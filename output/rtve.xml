@@ -2046,8 +2046,8 @@
   <programme start="20261216075000 +0100" stop="20261216103500 +0100" channel="TVE.Internacional.es">
     <title lang="es">La Hora De La 1</title>
     <desc lang="es">"La hora de la 1" es un programa magacine, en el que se aborda la actualidad política y social.</desc>
-    <url>https://www.rtve.es/v/17359868</url>
-    <icon src="https://img.rtve.es/v/17359868?w=100" />
+    <url>https://www.rtve.es/pr/131790</url>
+    <icon src="https://img.rtve.es/p/131790?w=100" />
   </programme>
   <programme start="20261216080400 +0100" stop="20261216083000 +0100" channel="Star.es">
     <title lang="es">Flash Moda Monograficos</title>
@@ -2219,12 +2219,6 @@
     <url>https://www.rtve.es/pr/76970</url>
     <icon src="https://img.rtve.es/p/76970?w=100" />
   </programme>
-  <programme start="20261216205500 +0100" stop="20261216215000 +0100" channel="La.1.es">
-    <title lang="es">Telediario 2</title>
-    <desc lang="es">PROGRAMA DE NOTICIAS DIARIAS EN DIRECTO</desc>
-    <url>https://www.rtve.es/v/17361404</url>
-    <icon src="https://img.rtve.es/v/17361404?w=400" />
-  </programme>
   <programme start="20261216205500 +0100" stop="20261216215000 +0100" channel="Star.es">
     <title lang="es">Me Meto En Un Jardin</title>
     <desc lang="es">Mercedes Milá recorre Cantabria junto a Miguel Ángel Revilla. Viajan por el Valle del Nansa y descubren los Jardines de Cabárceno.</desc>
@@ -2237,62 +2231,11 @@
     <url>https://www.rtve.es/v/17361404</url>
     <icon src="https://img.rtve.es/v/17361404?w=100" />
   </programme>
-  <programme start="20261216205500 +0100" stop="20261216224500 +0100" channel="Teledeporte.es">
-    <title lang="es">Futbol Copa Del Rey Sant Andru - Valencia</title>
-    <desc lang="es">FUTBOL COPA DEL REY 2026-2027</desc>
-    <url>https://www.rtve.es/v/17361465</url>
-    <icon src="https://img.rtve.es/v/17361465?w=400" />
-  </programme>
-  <programme start="20261216205800 +0100" stop="20261216215000 +0100" channel="Canal.24.h.es">
-    <title lang="es">Telediario 2</title>
-    <desc lang="es">PROGRAMA DE NOTICIAS DIARIAS EN DIRECTO</desc>
-    <url>https://www.rtve.es/v/17361404</url>
-    <icon src="https://img.rtve.es/v/17361404?w=400" />
-  </programme>
-  <programme start="20261216210000 +0100" stop="20261216213500 +0100" channel="La.2.es">
-    <title lang="es">Trivial Pursuit</title>
-    <desc lang="es">Nueva temporada de Trivial Pursuit: cuatro concursantes, las seis categorías del juego de siempre y una batalla por conquistar el centro del tablero.</desc>
-    <url>https://www.rtve.es/v/17361449</url>
-    <icon src="https://img.rtve.es/v/17361449?w=400" />
-  </programme>
-  <programme start="20261216212600 +0100" stop="20261216213800 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Rocky Kwaterner</title>
-    <desc lang="es">En el corazón de la Antártida, una expedición descubre a un joven Cromañón atrapado en el hielo. Repatriado a la Academia de Ciencias, el hibernado es extraído del hielo y milagrosamente vuelve a la vida. Es bautizado como Rocky Kwaterner.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/19/73/19731279_2CDA5C2588F6FA62.jpg" />
-  </programme>
-  <programme start="20261216213500 +0100" stop="20261216220500 +0100" channel="La.2.es">
-    <title lang="es">Cifras Y Letras</title>
-    <desc lang="es">Concurso cifras y letras.</desc>
-    <url>https://www.rtve.es/v/17035208</url>
-    <icon src="https://img.rtve.es/v/17035208?w=400" />
-  </programme>
-  <programme start="20261216213800 +0100" stop="20261216214500 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Kambu : Grey quiere ser nubeballena</title>
-    <desc lang="es">Con ayuda de Kambu, Grey luchará por cumplir su sueño, aunque en el camino, Kambu quede un poco colgado.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/54/28544312_d74decc900a27f5135e8f7171867f9f7.jpg" />
-  </programme>
-  <programme start="20261216214500 +0100" stop="20261216215300 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Kambu : La pizarra mágica</title>
-    <desc lang="es">Grey recibe de Kambu una pizarra mágica como regalo. Es muy divertida porque convierte lo que dibujas en realidad. Sin embargo, ambos aprenden que las apariencias engañan.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/54/28544312_d74decc900a27f5135e8f7171867f9f7.jpg" />
-  </programme>
   <programme start="20261216214500 +0100" stop="20261216215500 +0100" channel="TVE.Internacional.es">
     <title lang="es">Teledeporte 2</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
     <url>https://www.rtve.es/v/17361418</url>
     <icon src="https://img.rtve.es/v/17361418?w=100" />
-  </programme>
-  <programme start="20261216215000 +0100" stop="20261216215500 +0100" channel="Canal.24.h.es">
-    <title lang="es">Teledeporte 2</title>
-    <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
-    <url>https://www.rtve.es/v/17361418</url>
-    <icon src="https://img.rtve.es/v/17361418?w=400" />
-  </programme>
-  <programme start="20261216215000 +0100" stop="20261216215500 +0100" channel="La.1.es">
-    <title lang="es">Teledeporte 2</title>
-    <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
-    <url>https://www.rtve.es/v/17361418</url>
-    <icon src="https://img.rtve.es/v/17361418?w=400" />
   </programme>
   <programme start="20261216215000 +0100" stop="20261216230500 +0100" channel="Star.es">
     <title lang="es">Operacion Africa</title>
@@ -2300,44 +2243,11 @@
     <url>https://www.rtve.es/v/17105312</url>
     <icon src="https://img.rtve.es/v/17105312?w=100" />
   </programme>
-  <programme start="20261216215300 +0100" stop="20261216220500 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Gormiti : El Rey Riff</title>
-    <desc lang="es">Cryptus encuentra un fragmento de Elestar en el Reino del Fuego y lo aprovechará para atacar La Torre del Fuego. En ella, al no tener rey, no pueden atacar al enemigo hasta que tengan un rey.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808503_ac9570dd9a3144338734484c56fdc36f.jpg" />
-  </programme>
-  <programme start="20261216215500 +0100" stop="20261217003000 +0100" channel="Canal.24.h.es">
-    <title lang="es">La Noche En 24h</title>
-    <desc lang="es">INFORMATIVO DIARIO CON TERTULIA</desc>
-    <url>https://www.rtve.es/v/17361505</url>
-    <icon src="https://img.rtve.es/v/17361505?w=400" />
-  </programme>
-  <programme start="20261216215500 +0100" stop="20261216231500 +0100" channel="La.1.es">
-    <title lang="es">La Revuelta</title>
-    <desc lang="es">Acces de lunes a jueves en el prime time de la 1 de TVE.</desc>
-    <url>https://www.rtve.es/pr/1001565</url>
-    <icon src="https://img.rtve.es/p/1001565/imgportada?w=400" />
-  </programme>
   <programme start="20261216215500 +0100" stop="20261216222500 +0100" channel="TVE.Internacional.es">
     <title lang="es">Cifras Y Letras</title>
     <desc lang="es">Concurso cifras y letras.</desc>
     <url>https://www.rtve.es/pr/117610</url>
     <icon src="https://img.rtve.es/p/117610?w=100" />
-  </programme>
-  <programme start="20261216220500 +0100" stop="20261216221600 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Gormiti : La batalla por el Elestar</title>
-    <desc lang="es">Los amigos se enfrentan a Cryptus y los Darkans para conseguir el último fragmento de Elestar. Al ganar, Cryptus se llevará a Aoki, la Guardiana, con él. Lord Voidus intentará que se una a él, a la oscuridad, e intentará hacerse con la Elestar.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28809003_40042e55b63906aa9a09beab33d3df16.jpg" />
-  </programme>
-  <programme start="20261216220500 +0100" stop="20261216224000 +0100" channel="La.2.es">
-    <title lang="es">Cifras Y Letras</title>
-    <desc lang="es">Concurso cifras y letras.</desc>
-    <url>https://www.rtve.es/v/17361462</url>
-    <icon src="https://img.rtve.es/v/17361462?w=400" />
-  </programme>
-  <programme start="20261216221600 +0100" stop="20261216222700 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Pumpkin Reports : Canguro para Goliat</title>
-    <desc lang="es">Max se queda a solas con Goliath y su niñera. Teresa da tres sencillas órdenes a Max, muy importantes de cumplir: no dejar que Goliath oiga música de órgano, huela "pollo ahumado" o vea la Luna a través de la comida. Si lo hace, será terrible.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808779_e6e6947e39b79ce7707bb653d3d51e96.jpg" />
   </programme>
   <programme start="20261216222500 +0100" stop="20261216225500 +0100" channel="TVE.Internacional.es">
     <title lang="es">Cifras Y Letras</title>
@@ -2345,86 +2255,17 @@
     <url>https://www.rtve.es/v/16459624</url>
     <icon src="https://img.rtve.es/v/16459624?w=100" />
   </programme>
-  <programme start="20261216222700 +0100" stop="20261216223900 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Pumpkin Reports : El pollo maltés</title>
-    <desc lang="es">Max intenta limpiar su nombre cuando lo acusan de haber robado a la mascota de la escuela, la estatua de un pollo dorado.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28809031_e09d267efaccf8478d3c1a38f41d0067.jpg" />
-  </programme>
-  <programme start="20261216223900 +0100" stop="20261216225400 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Monstruos y Piratas</title>
-    <desc lang="es">Tesoros escondidos, islas misteriosas, mapas indescifrables y criaturas cómicas.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/20/06/20062385_445EF0715C786496.jpg" />
-  </programme>
-  <programme start="20261216224000 +0100" stop="20261216233500 +0100" channel="La.2.es">
-    <title lang="es">Documental</title>
-    <desc lang="es">DOCUMENTAL QUE CUENTA LA LUCHA PERSONAL DE PASCUAL MARAGALL CONTRA EL ALZEHIMER.</desc>
-  </programme>
-  <programme start="20261216224500 +0100" stop="20261216225500 +0100" channel="Teledeporte.es">
-    <title lang="es">Hockey Hierba Pro League Masc España- Paises Bajos</title>
-    <desc lang="es">Hockey Hierba. Acontecimientos Federación Española 2026.</desc>
-    <url>https://www.rtve.es/v/17361429</url>
-    <icon src="https://img.rtve.es/v/17361429?w=400" />
-  </programme>
-  <programme start="20261216225400 +0100" stop="20261216230100 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Cleo : Cleo, la espía</title>
-    <desc lang="es">Cleo ha descubierto unos nuevos lentes muy grandes que acercan las cosas que están muy lejos.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/58/12585958_1A14CC9490F6103D.jpg" />
-  </programme>
   <programme start="20261216225500 +0100" stop="20261216234500 +0100" channel="TVE.Internacional.es">
     <title lang="es">Valle Salvaje</title>
     <desc lang="es">La Temporada 4 de Valle Salvaje se centra en la nueva vida de Rafael como padre viudo y en los intentos de José Luis por recuperar su ducado.</desc>
     <url>https://www.rtve.es/v/17350092</url>
     <icon src="https://img.rtve.es/v/17350092?w=100" />
   </programme>
-  <programme start="20261216225500 +0100" stop="20261217003000 +0100" channel="Teledeporte.es">
-    <title lang="es">Estudio Estadio 2026-2027 (2026)</title>
-    <desc lang="es">ESTUDIO ESTADIO Temporada 2026-2027</desc>
-  </programme>
-  <programme start="20261216230100 +0100" stop="20261216230900 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Cleo : Abre los ojos</title>
-    <desc lang="es">Irma juega en el parque con sus amigos. ¡Pero se han apagado las farolas!</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/58/12585958_1A14CC9490F6103D.jpg" />
-  </programme>
   <programme start="20261216230500 +0100" stop="20261216234000 +0100" channel="Star.es">
     <title lang="es">Zoom Tendencias</title>
     <desc lang="es">ZOOM TENDENCIAS  viaja cada semana por diferentes rincones de España, mostrándonos innovadoras propuestas gastronómicas y hoteleras.</desc>
     <url>https://www.rtve.es/v/16584839</url>
     <icon src="https://img.rtve.es/v/16584839?w=100" />
-  </programme>
-  <programme start="20261216230900 +0100" stop="20261216231700 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Tutu : Baila baila sin parar</title>
-    <desc lang="es">El nuevo reto al que se enfrenta Tutu es el baile, así que tendrá que bailar y bailar sin parar.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808716_8fc5002df17be25c50131e7c9069ce7a.jpg" />
-  </programme>
-  <programme start="20261216231500 +0100" stop="20261217004000 +0100" channel="La.1.es">
-    <title lang="es">Hitster: El Juego De Los Grandes Éxitos</title>
-    <desc lang="es">`Hitster: el juego de los grandes éxitos¿, en este programa del concurso musical participan Grison, Ruth Lorenzo, Juan Sanguino y Carolina Iglesias.</desc>
-    <url>https://www.rtve.es/v/17357558</url>
-    <icon src="https://img.rtve.es/v/17357558?w=400" />
-  </programme>
-  <programme start="20261216231700 +0100" stop="20261216232400 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Momonsters : Robots</title>
-    <desc lang="es">Frederik, un niño danés de 5 años, revela su pasatiempo favorito: jugar con robots. A los Momonstros se les complica enseñar a sus robots algunos de sus juegos favoritos.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808741_74547c4744cca7aa4be8d29f56ceafb6.jpg" />
-  </programme>
-  <programme start="20261216232400 +0100" stop="20261216233200 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Momonsters : Piscina de bolas</title>
-    <desc lang="es">Cristina, una niña de 4 añitos que vive en España, cuenta lo que más le gusta del mundo: jugar en la piscina de pelotas. Mientras la mayoría de los Momonsters se divierten jugando como ella, Huhu pierde su pelota favorita. ¿Dónde está?</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808767_c0e571b31afe9d6e2568f74223f9aa48.jpg" />
-  </programme>
-  <programme start="20261216233200 +0100" stop="20261216233900 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Croco doc : Una bonita sonrisa. Ortodoncia</title>
-    <desc lang="es">Los compañeros de Bruno, el caballito, siempre se ríen de él porque tiene los dientes torcidos. Sus padres se dan cuenta del problema y piden una cita para ir al consultorio de Croco Doc. El doctor decide corregirle la dentadura con brackets.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808330_a0231e5d86746a6bc766884915e26d2f.jpg" />
-  </programme>
-  <programme start="20261216233500 +0100" stop="20261217012000 +0100" channel="La.2.es">
-    <title lang="es">Cine El 47</title>
-    <desc lang="es">1978. El extrarradio de Barcelona, levantado por migrantes extremeños y andaluces con sus propias manos, no es considerado parte de la ciudad.</desc>
-  </programme>
-  <programme start="20261216233900 +0100" stop="20261216234700 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Croco doc</title>
-    <desc lang="es">Serie que enseña a conocer las enfermedades y a vivir con tranquilidad la experiencia de ir al doctor. En Zoolandia, un pueblo habitado por animales, cuando los vecinos se enferman, acuden a consulta con un simpático doctor cocodrilo.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/74/28741779_5e33a9231aea746f0296b1a462b4bac8.jpg" />
   </programme>
   <programme start="20261216234000 +0100" stop="20261217003000 +0100" channel="Star.es">
     <title lang="es">Seis Hermanas</title>
@@ -2438,60 +2279,11 @@
     <url>https://www.rtve.es/v/17349370</url>
     <icon src="https://img.rtve.es/v/17349370?w=100" />
   </programme>
-  <programme start="20261216234700 +0100" stop="20261217000000 +0100" channel="Clan.Internacional.es">
-    <title lang="es">El mundo de Pau</title>
-    <desc lang="es">"El Mundo de Pau" cuenta la historia de un niño de 9 años con Síndrome de Down. Para Pau, un niño de 9 años con síndrome de Down, tener un cromosoma de más le hace ver el mundo con otros ojos; una mirada pura, limpia y cristalina.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/20/34/20340144_14B672CEC3753D39.jpg" />
-  </programme>
-  <programme start="20261217000000 +0100" stop="20261217002600 +0100" channel="Clan.Internacional.es">
-    <title lang="es">David el gnomo : El estanque del bosque</title>
-    <desc lang="es">Un amigo de David busca su ayuda porque hay un ciervo atrapado a punto de ahogarse.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28809046_f2315168605dbc46ed6e12393b0c13eb.jpg" />
-  </programme>
-  <programme start="20261217002600 +0100" stop="20261217003300 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Los Wawies : Surfeando el monzón</title>
-    <desc lang="es">Al ver unos monzones de Bangladés acercándose a Wawaland, Sha alerta a los Wawies.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/91/23913047_7016a1b99c028e7aa1a164797e56fbb6.jpg" />
-  </programme>
-  <programme start="20261217003000 +0100" stop="20261217010000 +0100" channel="Canal.24.h.es">
-    <title lang="es">Noticias 24 H</title>
-    <desc lang="es">INFORMACIÓN CONTINUA 24 HORAS 366 DIAS AL AÑO</desc>
-    <url>https://www.rtve.es/pr/46052</url>
-    <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
-  </programme>
   <programme start="20261217003000 +0100" stop="20261217013000 +0100" channel="Star.es">
     <title lang="es">Salón De Té La Moderna</title>
     <desc lang="es">En la subasta organizada por su esposa Maruja, don Emiliano mostrará una actitud excesivamente cercana con una invitada.</desc>
     <url>https://www.rtve.es/v/16265227</url>
     <icon src="https://img.rtve.es/v/16265227?w=100" />
-  </programme>
-  <programme start="20261217003000 +0100" stop="20261217003700 +0100" channel="Teledeporte.es">
-    <title lang="es">Futbol Copa Rey 1/16 Resumen Zamora - Betis</title>
-    <desc lang="es">Varios TDP 2026</desc>
-  </programme>
-  <programme start="20261217003300 +0100" stop="20261217004000 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Los Wawies : Quiero una batería</title>
-    <desc lang="es">Los Wawies observan a Sha bailando. Inspirado por la batería, Tok arma una con utensilios de cocina y le pide a Bow que le enseñe a tocar.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/91/23913047_7016a1b99c028e7aa1a164797e56fbb6.jpg" />
-  </programme>
-  <programme start="20261217003700 +0100" stop="20261217004400 +0100" channel="Teledeporte.es">
-    <title lang="es">Futbol Copa Rey 1/16 Resumen Ce Europa - Malaga Cf</title>
-    <desc lang="es">Varios TDP 2026</desc>
-  </programme>
-  <programme start="20261217004000 +0100" stop="20261217011100 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Aprendemos en Clan</title>
-    <desc lang="es">Programa dirigido a los niños, para que sigan aprendiendo desde casa y puedan afrontar los nuevos retos educativos.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/73/28736078_af15ab4b04238a4bbc1fff287b666569.jpg" />
-  </programme>
-  <programme start="20261217004000 +0100" stop="20261217021500 +0100" channel="La.1.es">
-    <title lang="es">Hitster: El Juego De Los Grandes Éxitos</title>
-    <desc lang="es">`Hitster: el juego de los grandes éxitos¿, en este programa del concurso musical participan Elena Furiase, Carmina Barrios, Mikel Herzog Jr y Toñi.</desc>
-    <url>https://www.rtve.es/v/17349537</url>
-    <icon src="https://img.rtve.es/v/17349537?w=400" />
-  </programme>
-  <programme start="20261217004400 +0100" stop="20261217005100 +0100" channel="Teledeporte.es">
-    <title lang="es">Futbol Copa Rey 1/16 Resumen Cartagena - Sevilla</title>
-    <desc lang="es">Varios TDP 2026</desc>
   </programme>
   <programme start="20261217004500 +0100" stop="20261217013500 +0100" channel="TVE.Internacional.es">
     <title lang="es">Un Pais Magico</title>
@@ -2499,52 +2291,11 @@
     <url>https://www.rtve.es/pr/111131</url>
     <icon src="https://img.rtve.es/p/111131?w=100" />
   </programme>
-  <programme start="20261217005100 +0100" stop="20261217010000 +0100" channel="Teledeporte.es">
-    <title lang="es">Futbol Copa Rey 1/16 Resumen Antequera - Villareal</title>
-    <desc lang="es">Varios TDP 2026</desc>
-  </programme>
-  <programme start="20261217010000 +0100" stop="20261217013000 +0100" channel="Canal.24.h.es">
-    <title lang="es">Noticias 24 H</title>
-    <desc lang="es">INFORMACIÓN CONTINUA 24 HORAS 366 DIAS AL AÑO</desc>
-    <url>https://www.rtve.es/pr/46052</url>
-    <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
-  </programme>
-  <programme start="20261217010000 +0100" stop="20261217024000 +0100" channel="Teledeporte.es">
-    <title lang="es">Baloncesto Champions League Baskets Bonn -Joventut</title>
-    <desc lang="es">BALONCESTO CHAMPIONS LEGAUE TEMPORADA 2026/2027</desc>
-  </programme>
-  <programme start="20261217011100 +0100" stop="20261217012300 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Bat Pat : Eructos y murciélagos</title>
-    <desc lang="es">Una dulce y pequeña hada lanza mal un hechizo sobre sí misma, haciendo que eructe los murciélagos que la siguen a todas partes. Los murciélagos le causan interminables problemas y le impiden preparar la poción curativa.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808646_395c6714c8a9ff868c08affe1371537b.jpg" />
-  </programme>
-  <programme start="20261217012000 +0100" stop="20261217021500 +0100" channel="La.2.es">
-    <title lang="es">Documentos Tv</title>
-    <desc lang="es">Bajo las remotas salinas del norte de Argentina se encuentran algunas de las mayores reservas de litio del mundo.</desc>
-    <url>https://www.rtve.es/v/17358967</url>
-    <icon src="https://img.rtve.es/v/17358967?w=400" />
-  </programme>
-  <programme start="20261217012300 +0100" stop="20261217013500 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Bat Pat : El pantano del año</title>
-    <desc lang="es">La madre de los Silver prepara su famoso (y maloliente) abono natural para sus flores, pero el abono desaparece. Descubren que lo cogió prestado Marsha, una criatura que está intentando poner feo su trozo de pantano.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808553_d37d2466a1e3922ff47bbd068316ea38.jpg" />
-  </programme>
-  <programme start="20261217013000 +0100" stop="20261217020000 +0100" channel="Canal.24.h.es">
-    <title lang="es">Noticias 24 H</title>
-    <desc lang="es">INFORMACIÓN CONTINUA 24 HORAS 366 DIAS AL AÑO</desc>
-    <url>https://www.rtve.es/pr/46052</url>
-    <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
-  </programme>
   <programme start="20261217013000 +0100" stop="20261217022000 +0100" channel="Star.es">
     <title lang="es">Acacias, 38</title>
     <desc lang="es">Serie diaria en la que se narraran la vida  de los personajes que habitan una comunidad de vecinos, aa principios del siglo XX en Madrid</desc>
     <url>https://www.rtve.es/v/4295299</url>
     <icon src="https://img.rtve.es/v/4295299?w=100" />
-  </programme>
-  <programme start="20261217013500 +0100" stop="20261217014800 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Bat Pat : La criatura de la laguna blech</title>
-    <desc lang="es">Algo ha dejado la piscina pública de Fogville hecha un desastre. El culpable misterioso también dejó una suciedad fangosa en la piscina para niños de Bat Pat, arruinando la fiesta en la piscina.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808738_97c43320b36ec3ae0b8c12ecb05c1bda.jpg" />
   </programme>
   <programme start="20261217013500 +0100" stop="20261217020000 +0100" channel="TVE.Internacional.es">
     <title lang="es">Aqui La Tierra</title>
@@ -2552,49 +2303,11 @@
     <url>https://www.rtve.es/pr/76970</url>
     <icon src="https://img.rtve.es/p/76970?w=100" />
   </programme>
-  <programme start="20261217014800 +0100" stop="20261217015900 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Polinópolis</title>
-    <desc lang="es">En Polinópolis, un grupo increíblemente diverso de amigos se enfrenta a sus primeras experiencias en la vida... ¡Y de las maneras más extrañas e inesperadas!</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/96/12962965_35B333F1FB8FE76F.jpg" />
-  </programme>
-  <programme start="20261217015900 +0100" stop="20261217021100 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Polinópolis</title>
-    <desc lang="es">En Polinópolis, un grupo increíblemente diverso de amigos se enfrenta a sus primeras experiencias en la vida... ¡Y de las maneras más extrañas e inesperadas!</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/96/12962965_35B333F1FB8FE76F.jpg" />
-  </programme>
-  <programme start="20261217020000 +0100" stop="20261217023000 +0100" channel="Canal.24.h.es">
-    <title lang="es">Td Internacional 24 Horas</title>
-    <desc lang="es">TELEDIARIO DE EMISIÓN INTERNACIONAL</desc>
-    <url>https://www.rtve.es/pr/1726</url>
-    <icon src="https://img.rtve.es/p/1726/imgportada?w=400" />
-  </programme>
   <programme start="20261217020000 +0100" stop="20261217023000 +0100" channel="TVE.Internacional.es">
     <title lang="es">Td Internacional 24 Horas</title>
     <desc lang="es">TELEDIARIO DE EMISIÓN INTERNACIONAL</desc>
     <url>https://www.rtve.es/pr/1726</url>
     <icon src="https://img.rtve.es/p/1726?w=100" />
-  </programme>
-  <programme start="20261217021100 +0100" stop="20261217021600 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Turu y los Turulecos : Turu y el rock</title>
-    <desc lang="es">Mr. Cocoricó busca al mejor cerdo del mundo para participar en un concurso. Ritmo intenta superar todo tipo de pruebas, pero no logra comportarse como un cerdo normal. Sus amigas le hacen darse cuenta de que todo el mundo es diferente.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808361_5b229602c641d21f3d1966504e375382.jpg" />
-  </programme>
-  <programme start="20261217021500 +0100" stop="20261217051000 +0100" channel="La.1.es">
-    <title lang="es">La Noche En 24h</title>
-    <desc lang="es">INFORMATIVO DIARIO CON TERTULIA</desc>
-    <url>https://www.rtve.es/v/17361505</url>
-    <icon src="https://img.rtve.es/v/17361505?w=400" />
-  </programme>
-  <programme start="20261217021500 +0100" stop="20261217024500 +0100" channel="La.2.es">
-    <title lang="es">Metropolis</title>
-    <desc lang="es">Capítulo dedicado al universo plástico de la artista vasca Abigail Lazkoz.</desc>
-    <url>https://www.rtve.es/v/17359111</url>
-    <icon src="https://img.rtve.es/v/17359111?w=400" />
-  </programme>
-  <programme start="20261217021600 +0100" stop="20261217022200 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Turu y los Turulecos : Turu y el pop</title>
-    <desc lang="es">Los Turulecos deciden formar sus propias bandas solistas, ya que no logran ponerse de acuerdo. Isabel se entera de lo ocurrido, los graba por separado y luego mezcla las pistas. Al escucharlo, los amigos se dan cuenta de que suenan mejor juntos.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808361_5b229602c641d21f3d1966504e375382.jpg" />
   </programme>
   <programme start="20261217022000 +0100" stop="20261217032500 +0100" channel="Star.es">
     <title lang="es">La Promesa</title>
@@ -2602,67 +2315,11 @@
     <url>https://www.rtve.es/v/17115021</url>
     <icon src="https://img.rtve.es/v/17115021?w=100" />
   </programme>
-  <programme start="20261217022200 +0100" stop="20261217023000 +0100" channel="Clan.Internacional.es">
-    <title lang="es">La granja feliz : Del trigo al pan</title>
-    <desc lang="es">Peter, la alpaca, aparece en la granja con su camioneta: necesita 400 hogazas de pan para repartir entre los más necesitados. Va a ser todo un reto.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/54/28544670_6ae5d997444b3edd42b1522b16644435.jpg" />
-  </programme>
-  <programme start="20261217023000 +0100" stop="20261217030000 +0100" channel="Canal.24.h.es">
-    <title lang="es">Td Internacional 24 Horas</title>
-    <desc lang="es">TELEDIARIO DE EMISIÓN INTERNACIONAL</desc>
-    <url>https://www.rtve.es/pr/1726</url>
-    <icon src="https://img.rtve.es/p/1726/imgportada?w=400" />
-  </programme>
-  <programme start="20261217023000 +0100" stop="20261217024000 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Los lunnis de leyenda : Trasgu</title>
-    <desc lang="es">Presentación del Trasgu o Trasgo, un duende de la mitología clásica del norte de España, pero de clara influencia celta. Entre los germanos, es conocido como "Gremlin" o "Kobold".</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808700_ead510c6435f052e5230bfd378fe8d92.jpg" />
-  </programme>
   <programme start="20261217023000 +0100" stop="20261217034500 +0100" channel="TVE.Internacional.es">
     <title lang="es">La Revuelta</title>
     <desc lang="es">Acces de lunes a jueves en el prime time de la 1 de TVE.</desc>
     <url>https://www.rtve.es/pr/1001565</url>
     <icon src="https://img.rtve.es/p/1001565?w=100" />
-  </programme>
-  <programme start="20261217024000 +0100" stop="20261217025200 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Los lunnis de leyenda : La maruxaina</title>
-    <desc lang="es">Cuentan que una sirena quería hacer amigos. Pero fue capturada por unos marineros, pues creían que les traía problemas.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808377_13e48b910932eecfea80833ff556b8ab.jpg" />
-  </programme>
-  <programme start="20261217024000 +0100" stop="20261217035000 +0100" channel="Teledeporte.es">
-    <title lang="es">Waterpolo Champions League Havk Miadost Zagreb- Zodiac Cnab Desde Croacia</title>
-    <desc lang="es">Waterpolo. Champions League 2026-27.</desc>
-  </programme>
-  <programme start="20261217024500 +0100" stop="20261217031000 +0100" channel="La.2.es">
-    <title lang="es">Los Conciertos De Radio 3</title>
-    <desc lang="es">Actuaciones de artistas y bandas del panorama musical actual.</desc>
-    <url>https://www.rtve.es/v/17362294</url>
-    <icon src="https://img.rtve.es/v/17362294?w=400" />
-  </programme>
-  <programme start="20261217025200 +0100" stop="20261217030500 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Invention Story</title>
-    <desc lang="es">En un bosque mágico cerca de un pueblo llamado Zanahoria, un creativo y reflexivo zorro crea inventos originales que están relacionados con distintos ámbitos de la vida diaria.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/59/12591073_7B36BEF5E8587124.jpg" />
-  </programme>
-  <programme start="20261217030000 +0100" stop="20261217033000 +0100" channel="Canal.24.h.es">
-    <title lang="es">Td Internacional 24 Horas</title>
-    <desc lang="es">TELEDIARIO DE EMISIÓN INTERNACIONAL</desc>
-    <url>https://www.rtve.es/pr/1726</url>
-    <icon src="https://img.rtve.es/p/1726/imgportada?w=400" />
-  </programme>
-  <programme start="20261217030500 +0100" stop="20261217032000 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Invention Story</title>
-    <desc lang="es">En un bosque mágico cerca de un pueblo llamado Zanahoria, un creativo y reflexivo zorro crea inventos originales que están relacionados con distintos ámbitos de la vida diaria.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/59/12591073_7B36BEF5E8587124.jpg" />
-  </programme>
-  <programme start="20261217031000 +0100" stop="20261217033000 +0100" channel="La.2.es">
-    <title lang="es">Making Of Desposados</title>
-    <desc lang="es">Making of del rodaje del largometraje "DESPOSADOS", dirigido por Vicente Villanueva.</desc>
-  </programme>
-  <programme start="20261217032000 +0100" stop="20261217033200 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Rocky Kwaterner</title>
-    <desc lang="es">En el corazón de la Antártida, una expedición descubre a un joven Cromañón atrapado en el hielo. Repatriado a la Academia de Ciencias, el hibernado es extraído del hielo y milagrosamente vuelve a la vida. Es bautizado como Rocky Kwaterner.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/19/73/19731279_2CDA5C2588F6FA62.jpg" />
   </programme>
   <programme start="20261217032500 +0100" stop="20261217043500 +0100" channel="Star.es">
     <title lang="es">Victor Ros (Último Capítulo)</title>
@@ -2670,121 +2327,16 @@
     <url>https://www.rtve.es/v/3840981</url>
     <icon src="https://img.rtve.es/v/3840981?w=100" />
   </programme>
-  <programme start="20261217033000 +0100" stop="20261217040000 +0100" channel="Canal.24.h.es">
-    <title lang="es">Metropolis</title>
-    <desc lang="es">Capítulo dedicado al Arte Sonoro en España de la mano del investigador Miguel Álvarez-Fernández.</desc>
-    <url>https://www.rtve.es/v/17342931</url>
-    <icon src="https://img.rtve.es/v/17342931?w=400" />
-  </programme>
-  <programme start="20261217033000 +0100" stop="20261217044500 +0100" channel="La.2.es">
-    <title lang="es">Cine Rock Bottom</title>
-    <desc lang="es">La apasionada historia de amor de una joven pareja inmersa en la vorágine creativa de la cultura hippie de los 70 al son de la música de Robert Wyatt.</desc>
-  </programme>
-  <programme start="20261217033200 +0100" stop="20261217034500 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Rocky Kwaterner</title>
-    <desc lang="es">En el corazón de la Antártida, una expedición descubre a un joven Cromañón atrapado en el hielo. Repatriado a la Academia de Ciencias, el hibernado es extraído del hielo y milagrosamente vuelve a la vida. Es bautizado como Rocky Kwaterner.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/19/73/19731279_2CDA5C2588F6FA62.jpg" />
-  </programme>
-  <programme start="20261217034500 +0100" stop="20261217035200 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Kambu : ¡No te comas el coco!</title>
-    <desc lang="es">Tras un día duro de trabajo, Kambu y sus colegas tienen mucha sed y apetito, cuando creen que un coco les salvará el día. ¿Con quién se encuentran?</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/54/28544312_d74decc900a27f5135e8f7171867f9f7.jpg" />
-  </programme>
   <programme start="20261217034500 +0100" stop="20261217052000 +0100" channel="TVE.Internacional.es">
     <title lang="es">Hitster: El Juego De Los Grandes Éxitos</title>
     <desc lang="es">`Hitster: el juego de los grandes éxitos¿, en este programa del concurso musical participan Grison, Ruth Lorenzo, Juan Sanguino y Carolina Iglesias.</desc>
     <url>https://www.rtve.es/v/17357558</url>
     <icon src="https://img.rtve.es/v/17357558?w=100" />
   </programme>
-  <programme start="20261217035000 +0100" stop="20261217052500 +0100" channel="Teledeporte.es">
-    <title lang="es">Futbol Sala Seleccion Fem España-Portugal</title>
-    <desc lang="es">FUTBOL SALA SELECCION ESPAÑOLA FEMENINA Y MASCULINA</desc>
-  </programme>
-  <programme start="20261217035200 +0100" stop="20261217040000 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Kambu : El espíritu de la Navidad</title>
-    <desc lang="es">Moe llama a Kambu para que lo ayude con su árbol de Navidad, pero Kambu no está dispuesto a dejarse llevar por el espíritu de la Navidad tan fácilmente.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/54/28544312_d74decc900a27f5135e8f7171867f9f7.jpg" />
-  </programme>
-  <programme start="20261217040000 +0100" stop="20261217043000 +0100" channel="Canal.24.h.es">
-    <title lang="es">Td Internacional 24 Horas</title>
-    <desc lang="es">TELEDIARIO DE EMISIÓN INTERNACIONAL</desc>
-    <url>https://www.rtve.es/pr/1726</url>
-    <icon src="https://img.rtve.es/p/1726/imgportada?w=400" />
-  </programme>
-  <programme start="20261217040000 +0100" stop="20261217041200 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Gormiti : Defensa de la torre</title>
-    <desc lang="es">Ikor, durante un entrenamiento, le quitará energía a La Torre por accidente, debilitando sus defensas. Lord Voidus aprovechará este momento para atacar.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808549_ea81aab7aa6306ccc7640b0a12046c32.jpg" />
-  </programme>
-  <programme start="20261217041200 +0100" stop="20261217042300 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Gormiti : El camino del fuego</title>
-    <desc lang="es">Los amigos están en el Reino del Fuego, pero la hermana de Riff los tomará como prisioneros y los llevará al castillo. Debido a esto, Kratus aparecerá y logrará hacerse con un fragmento del fuego de la Elestar.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808937_b09536eeba7ae733da985c637c38d20a.jpg" />
-  </programme>
-  <programme start="20261217042300 +0100" stop="20261217043400 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Pumpkin Reports : Un día en la vida de Teresa</title>
-    <desc lang="es">Max tiende una trampa a Teresa para que esta caiga víctima de sus propias mentiras y contradicciones, por lo que la apunta como voluntaria a un programa de televisión que documenta por un día la vida de una persona.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808391_b70e6c922cf4913318f8b9bb43e44a50.jpg" />
-  </programme>
-  <programme start="20261217043000 +0100" stop="20261217050000 +0100" channel="Canal.24.h.es">
-    <title lang="es">Conversatorios En Casa De América</title>
-    <desc lang="es">Programa semanal de entrevistas a personajes relacionados con el mundo iberoamericano</desc>
-    <url>https://www.rtve.es/v/17354741</url>
-    <icon src="https://img.rtve.es/v/17354741?w=400" />
-  </programme>
-  <programme start="20261217043400 +0100" stop="20261217044600 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Pumpkin Reports : ¡Atrapa a ese pollo!</title>
-    <desc lang="es">El pollo de Goliath se toma, confundiéndola con maíz, una partícula que lo clona primero en 2, luego en 4, después en 8, más tarde en 16, y así sucesivamente.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808878_3b1c123229db7c5ce6f225e8628df421.jpg" />
-  </programme>
   <programme start="20261217043500 +0100" stop="20261217054000 +0100" channel="Star.es">
     <title lang="es">Documental</title>
     <desc lang="es">DOCUMENTAL QUE RELATA LA TRAMA DE ESPIONAJE ESPAÑOL EN LA II GUERRA MUNDIAL.</desc>
     <icon src="https://img.rtve.es/css/rtveplay.2021/i/iconos/iconguiamas.svg" />
-  </programme>
-  <programme start="20261217044500 +0100" stop="20261217051000 +0100" channel="La.2.es">
-    <title lang="es">Documental La Carrera De La Vida</title>
-    <desc lang="es">En este episodio, se explora la Carrera de la Vida a pequeña escala, pero no menos competitiva o cruel.</desc>
-    <url>https://www.rtve.es/pr/138250</url>
-    <icon src="https://img.rtve.es/p/138250/imgportada?w=400" />
-  </programme>
-  <programme start="20261217044600 +0100" stop="20261217050100 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Monstruos y Piratas</title>
-    <desc lang="es">Tesoros escondidos, islas misteriosas, mapas indescifrables y criaturas cómicas.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/20/06/20062385_445EF0715C786496.jpg" />
-  </programme>
-  <programme start="20261217050000 +0100" stop="20261217053000 +0100" channel="Canal.24.h.es">
-    <title lang="es">Td Internacional 24 Horas</title>
-    <desc lang="es">TELEDIARIO DE EMISIÓN INTERNACIONAL</desc>
-    <url>https://www.rtve.es/pr/1726</url>
-    <icon src="https://img.rtve.es/p/1726/imgportada?w=400" />
-  </programme>
-  <programme start="20261217050100 +0100" stop="20261217050900 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Cleo : Las gafas viajeras</title>
-    <desc lang="es">Las gafas de Irma se teletransportan y Cleo, como buena investigadora, siempre las encuentra.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/58/12585958_1A14CC9490F6103D.jpg" />
-  </programme>
-  <programme start="20261217050900 +0100" stop="20261217051700 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Tutu : Juegas al golfcesto</title>
-    <desc lang="es">Tutú se enfrenta esta vez a jugar al golf-cesto y ver si podrá resolver este reto.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808514_36f66d4c1edcc0ffcc35ec0a8d44dc95.jpg" />
-  </programme>
-  <programme start="20261217051000 +0100" stop="20261217060000 +0100" channel="La.1.es">
-    <title lang="es">Noticias 24 H</title>
-    <desc lang="es">INFORMACIÓN CONTINUA 24 HORAS 366 DIAS AL AÑO</desc>
-    <url>https://www.rtve.es/pr/46052</url>
-    <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
-  </programme>
-  <programme start="20261217051000 +0100" stop="20261217053000 +0100" channel="La.2.es">
-    <title lang="es">¡qué Animal!</title>
-    <desc lang="es">Programa de divulgacion cientifica que repasará las curiosidades de la naturaleza y fauna de la península y las islas a través de sus hábitats.</desc>
-    <url>https://www.rtve.es/v/5742635</url>
-    <icon src="https://img.rtve.es/v/5742635?w=400" />
-  </programme>
-  <programme start="20261217051700 +0100" stop="20261217052400 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Momonstros : Origami</title>
-    <desc lang="es">Una niña japonesa de cinco años revela lo que más le gusta: hacer origami. Los Momonstros eligen una figura para aprender a hacer origami.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808526_c608630e9a2c452938b071913c6debbc.jpg" />
   </programme>
   <programme start="20261217052000 +0100" stop="20261217064000 +0100" channel="TVE.Internacional.es">
     <title lang="es">La Cena De Los Idiotas</title>
@@ -2792,58 +2344,11 @@
     <url>https://www.rtve.es/v/17357541</url>
     <icon src="https://img.rtve.es/v/17357541?w=100" />
   </programme>
-  <programme start="20261217052400 +0100" stop="20261217053200 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Momonsters : Coches eléctricos</title>
-    <desc lang="es">William, un niño alemán de cinco años, revela su pasatiempo favorito: jugar con autos eléctricos. Los Momonstros organizan una carrera y el premio es un delicioso bizcocho.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808892_235fba18d1046cefd31256d56b5dc80a.jpg" />
-  </programme>
-  <programme start="20261217052500 +0100" stop="20261217060000 +0100" channel="Teledeporte.es">
-    <title lang="es">Hockey Hierba Pro League Fem España-Paises Bajos</title>
-    <desc lang="es">Hockey Hierba. Acontecimientos Federación Española 2026.</desc>
-  </programme>
-  <programme start="20261217053000 +0100" stop="20261217060000 +0100" channel="Canal.24.h.es">
-    <title lang="es">Td Internacional 24 Horas</title>
-    <desc lang="es">TELEDIARIO DE EMISIÓN INTERNACIONAL</desc>
-    <url>https://www.rtve.es/pr/1726</url>
-    <icon src="https://img.rtve.es/p/1726/imgportada?w=400" />
-  </programme>
-  <programme start="20261217053000 +0100" stop="20261217060000 +0100" channel="La.2.es">
-    <title lang="es">La Aventura Del Saber</title>
-    <desc lang="es">Programa divulgativo sobre educación</desc>
-    <url>https://www.rtve.es/v/17351358</url>
-    <icon src="https://img.rtve.es/v/17351358?w=400" />
-  </programme>
-  <programme start="20261217053200 +0100" stop="20261217053900 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Croco doc</title>
-    <desc lang="es">Serie que enseña a conocer las enfermedades y a vivir con tranquilidad la experiencia de ir al doctor. En Zoolandia, un pueblo habitado por animales, cuando los vecinos se enferman, acuden a consulta con un simpático doctor cocodrilo.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/74/28741779_5e33a9231aea746f0296b1a462b4bac8.jpg" />
-  </programme>
-  <programme start="20261217053900 +0100" stop="20261217054700 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Croco doc</title>
-    <desc lang="es">Serie que enseña a conocer las enfermedades y a vivir con tranquilidad la experiencia de ir al doctor. En Zoolandia, un pueblo habitado por animales, cuando los vecinos se enferman, acuden a consulta con un simpático doctor cocodrilo.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/74/28741779_5e33a9231aea746f0296b1a462b4bac8.jpg" />
-  </programme>
   <programme start="20261217054000 +0100" stop="20261217064000 +0100" channel="Star.es">
     <title lang="es">Salón De Té La Moderna</title>
     <desc lang="es">En la subasta organizada por su esposa Maruja, don Emiliano mostrará una actitud excesivamente cercana con una invitada.</desc>
     <url>https://www.rtve.es/v/16265227</url>
     <icon src="https://img.rtve.es/v/16265227?w=100" />
-  </programme>
-  <programme start="20261217054700 +0100" stop="20261217060000 +0100" channel="Clan.Internacional.es">
-    <title lang="es">El mundo de Pau</title>
-    <desc lang="es">"El Mundo de Pau" cuenta la historia de un niño de 9 años con Síndrome de Down. Para Pau, un niño de 9 años con síndrome de Down, tener un cromosoma de más le hace ver el mundo con otros ojos; una mirada pura, limpia y cristalina.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/20/34/20340144_14B672CEC3753D39.jpg" />
-  </programme>
-  <programme start="20261217060000 +0100" stop="20261217075000 +0100" channel="Canal.24.h.es">
-    <title lang="es">Telediario Matinal</title>
-    <desc lang="es">ESPACIO DE INFORMACIÓN DIARIA EN DIRECTO</desc>
-    <url>https://www.rtve.es/v/17361537</url>
-    <icon src="https://img.rtve.es/v/17361537?w=400" />
-  </programme>
-  <programme start="20261217060000 +0100" stop="20261217062000 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Big Band Clan</title>
-    <desc lang="es">Las aventuras de cuatro niños en la hora extra matinal que comparten antes de entrar a clase con un loco maestro que les quiere mostrar las maravillas de la ciencia.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/22/37/22370975_6bc9223f01035c6109b06f2b28421195.jpg" />
   </programme>
   <programme start="20261217060000 +0100" stop="20261217062300 +0100" channel="Clan.es">
     <title lang="es">Superkitties</title>
@@ -2851,47 +2356,11 @@
     <url>https://www.rtve.es/v/17062240</url>
     <icon src="https://img.rtve.es/v/17062240?w=400" />
   </programme>
-  <programme start="20261217060000 +0100" stop="20261217075000 +0100" channel="La.1.es">
-    <title lang="es">Telediario Matinal</title>
-    <desc lang="es">ESPACIO DE INFORMACIÓN DIARIA EN DIRECTO</desc>
-    <url>https://www.rtve.es/v/17361537</url>
-    <icon src="https://img.rtve.es/v/17361537?w=400" />
-  </programme>
-  <programme start="20261217060000 +0100" stop="20261217063000 +0100" channel="La.2.es">
-    <title lang="es">La Aventura Del Saber</title>
-    <desc lang="es">Programa divulgativo sobre educación</desc>
-    <url>https://www.rtve.es/v/17351358</url>
-    <icon src="https://img.rtve.es/v/17351358?w=400" />
-  </programme>
-  <programme start="20261217060000 +0100" stop="20261217065000 +0100" channel="Teledeporte.es">
-    <title lang="es">Hockey Hierba</title>
-  </programme>
-  <programme start="20261217062000 +0100" stop="20261217062700 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Los Wawies : Un día en el huerto</title>
-    <desc lang="es">Sha planea un día en el huerto, pero parece que al único que le agrada lo que está tratando de hacer es a Opo.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/91/23913047_7016a1b99c028e7aa1a164797e56fbb6.jpg" />
-  </programme>
   <programme start="20261217062300 +0100" stop="20261217064400 +0100" channel="Clan.es">
     <title lang="es">Los Green En La Gran Ciudad</title>
     <desc lang="es">APTO PARA TODOS LOS CRICKET - UN BAILE COUNTRY MUY HOGAREÑO</desc>
     <url>https://www.rtve.es/pr/1029518</url>
     <icon src="https://img.rtve.es/p/1029518/imgportada?w=400" />
-  </programme>
-  <programme start="20261217062700 +0100" stop="20261217063500 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Los Wawies : Pájaro desorientado</title>
-    <desc lang="es">Sha observa los Pirineos a través de sus catalejos, cuando un objeto volador se acerca rápidamente y se estrella contra el Gran Árbol, cayendo sobre Tok. Al recogerlo, descubre que es un pájaro anciano y pequeño con el ala rota.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/91/23913047_7016a1b99c028e7aa1a164797e56fbb6.jpg" />
-  </programme>
-  <programme start="20261217063000 +0100" stop="20261217064500 +0100" channel="La.2.es">
-    <title lang="es">That'S English</title>
-    <desc lang="es">Intermedio B2.</desc>
-    <url>https://www.rtve.es/pr/1731</url>
-    <icon src="https://img.rtve.es/p/1731/imgportada?w=400" />
-  </programme>
-  <programme start="20261217063500 +0100" stop="20261217070600 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Aprendemos en Clan</title>
-    <desc lang="es">Programa dirigido a los niños, para que sigan aprendiendo desde casa y puedan afrontar los nuevos retos educativos.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/73/28736078_af15ab4b04238a4bbc1fff287b666569.jpg" />
   </programme>
   <programme start="20261217064000 +0100" stop="20261217074000 +0100" channel="Star.es">
     <title lang="es">Seis Hermanas</title>
@@ -2911,20 +2380,11 @@
     <url>https://www.rtve.es/pr/1029518</url>
     <icon src="https://img.rtve.es/p/1029518/imgportada?w=400" />
   </programme>
-  <programme start="20261217064500 +0100" stop="20261217065500 +0100" channel="La.2.es">
-    <title lang="es">That'S English</title>
-    <desc lang="es">Intermedio B2.</desc>
-    <url>https://www.rtve.es/pr/1731</url>
-    <icon src="https://img.rtve.es/p/1731/imgportada?w=400" />
-  </programme>
   <programme start="20261217065000 +0100" stop="20261217082500 +0100" channel="Teledeporte.es">
     <title lang="es">Hockey Hierba Acont Fed Española 2026 Transm</title>
     <desc lang="es">Hockey Hierba. Acontecimientos Federación Española 2026.</desc>
     <url>https://www.rtve.es/v/17361429</url>
     <icon src="https://img.rtve.es/v/17361429?w=400" />
-  </programme>
-  <programme start="20261217065500 +0100" stop="20261217071500 +0100" channel="La.2.es">
-    <title lang="es">La 2 Express</title>
   </programme>
   <programme start="20261217070500 +0100" stop="20261217071200 +0100" channel="Clan.es">
     <title lang="es">Bluey</title>
@@ -2932,31 +2392,15 @@
     <url>https://www.rtve.es/v/17055274</url>
     <icon src="https://img.rtve.es/v/17055274?w=400" />
   </programme>
-  <programme start="20261217070600 +0100" stop="20261217071800 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Bat Pat : Yeti o no</title>
-    <desc lang="es">Los hermanos Silver dejan Fogville para un viaje a la montaña. Bat Pat y Leo tienen el plan perfecto para ganar el torneo anual de bolas de nieve y Martin se quiere inscribir en el concurso de muñecos de nieve históricos.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808316_23cc5dd3ac8dc60598dfb798899068f8.jpg" />
-  </programme>
   <programme start="20261217071200 +0100" stop="20261217071900 +0100" channel="Clan.es">
     <title lang="es">Bluey</title>
     <desc lang="es">Mientras Bluey y Bingo están jugando con su papá, Bingo encuentra en el cesto de los juguetes el xilófono mágico.</desc>
     <url>https://www.rtve.es/v/16867726</url>
     <icon src="https://img.rtve.es/v/16867726?w=400" />
   </programme>
-  <programme start="20261217071500 +0100" stop="20261217074000 +0100" channel="La.2.es">
-    <title lang="es">Documental La Carrera De La Vida</title>
-    <desc lang="es">Los depredadores submarinos han adoptado medidas extremas para sobrevivir y cazar. .</desc>
-    <url>https://www.rtve.es/pr/138250</url>
-    <icon src="https://img.rtve.es/p/138250/imgportada?w=400" />
-  </programme>
   <programme start="20261217071500 +0100" stop="20261217072000 +0100" channel="TVE.Internacional.es">
     <title lang="es">Ajuste Esto Es Espana  Monte Gorbea</title>
     <icon src="https://img.rtve.es/css/rtveplay.2021/i/iconos/iconguiamas.svg" />
-  </programme>
-  <programme start="20261217071800 +0100" stop="20261217073000 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Bat Pat : La bloguera del pantano</title>
-    <desc lang="es">Martin planea una cita con Melissa, pero la niña desaparece. Un largo rastro de ropa y accesorios lleva a nuestros héroes a una cueva oscura y misteriosa. Allí encuentran a Chia Furini, una ogra a la que le gustaría convertirse en blogger de moda.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808324_c45b2cb0bc835a524170fde71ebf077c.jpg" />
   </programme>
   <programme start="20261217071900 +0100" stop="20261217072600 +0100" channel="Clan.es">
     <title lang="es">Bluey</title>
@@ -2973,11 +2417,6 @@
     <desc lang="es">El príncipe Pete tiene un problema real: no puede dormirse ni con un plato de sopa de guisantes. A ver qué se les ocurre a Mickey y a sus am...</desc>
     <url>https://www.rtve.es/v/16825163</url>
     <icon src="https://img.rtve.es/v/16825163?w=400" />
-  </programme>
-  <programme start="20261217073000 +0100" stop="20261217074300 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Bat Pat : ¡Ho! ¡Ho! ¡Ho! Atroz Navidad - parte 1</title>
-    <desc lang="es">Una criatura peluda llamada Peladilla McJingle quiere ser uno de los elfos de Papá Noel, pero todos los juguetes que hace son terroríficos.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808616_f3d5871a06e244291fadd8897c8e7c10.jpg" />
   </programme>
   <programme start="20261217073000 +0100" stop="20261217075000 +0100" channel="TVE.Internacional.es">
     <title lang="es">Telediario Matinal</title>
@@ -2997,16 +2436,11 @@
     <url>https://www.rtve.es/v/6010630</url>
     <icon src="https://img.rtve.es/v/6010630?w=100" />
   </programme>
-  <programme start="20261217074300 +0100" stop="20261217075400 +0100" channel="Clan.Internacional.es">
-    <title lang="es">Polinópolis</title>
-    <desc lang="es">En Polinópolis, un grupo increíblemente diverso de amigos se enfrenta a sus primeras experiencias en la vida... ¡Y de las maneras más extrañas e inesperadas!</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/96/12962965_35B333F1FB8FE76F.jpg" />
-  </programme>
   <programme start="20261217075000 +0100" stop="20261217103500 +0100" channel="Canal.24.h.es">
     <title lang="es">La Hora De La 1</title>
     <desc lang="es">"La hora de la 1" es un programa magacine, en el que se aborda la actualidad política y social.</desc>
-    <url>https://www.rtve.es/pr/131790</url>
-    <icon src="https://img.rtve.es/p/131790/imgportada?w=400" />
+    <url>https://www.rtve.es/v/17363698</url>
+    <icon src="https://img.rtve.es/v/17363698?w=400" />
   </programme>
   <programme start="20261217075000 +0100" stop="20261217081300 +0100" channel="Clan.es">
     <title lang="es">Spidey Y Su Superequipo</title>
@@ -3016,14 +2450,14 @@
   <programme start="20261217075000 +0100" stop="20261217103500 +0100" channel="La.1.es">
     <title lang="es">La Hora De La 1</title>
     <desc lang="es">"La hora de la 1" es un programa magacine, en el que se aborda la actualidad política y social.</desc>
-    <url>https://www.rtve.es/pr/131790</url>
-    <icon src="https://img.rtve.es/p/131790/imgportada?w=400" />
+    <url>https://www.rtve.es/v/17363698</url>
+    <icon src="https://img.rtve.es/v/17363698?w=400" />
   </programme>
   <programme start="20261217075000 +0100" stop="20261217103500 +0100" channel="TVE.Internacional.es">
     <title lang="es">La Hora De La 1</title>
     <desc lang="es">"La hora de la 1" es un programa magacine, en el que se aborda la actualidad política y social.</desc>
-    <url>https://www.rtve.es/pr/131790</url>
-    <icon src="https://img.rtve.es/p/131790?w=100" />
+    <url>https://www.rtve.es/v/17363698</url>
+    <icon src="https://img.rtve.es/v/17363698?w=100" />
   </programme>
   <programme start="20261217075400 +0100" stop="20261217080600 +0100" channel="Clan.Internacional.es">
     <title lang="es">Polinópolis</title>
@@ -3136,7 +2570,7 @@
   <programme start="20261217091000 +0100" stop="20261217091700 +0100" channel="Clan.es">
     <title lang="es">Momonsters</title>
     <desc lang="es">Antoine, un niño de 5 de Francia, le cuenta a los Momonsters lo que más le gusta del mundo: Hacer puzzles</desc>
-    <url>https://www.rtve.es/play/clan/directo/</url>
+    <url>https://www.rtve.es/v/5544271</url>
     <icon src="https://img.rtve.es/v/5544271?w=400" />
   </programme>
   <programme start="20261217091000 +0100" stop="20261217094000 +0100" channel="Star.es">
@@ -3169,8 +2603,8 @@
   <programme start="20261217093000 +0100" stop="20261217095500 +0100" channel="La.2.es">
     <title lang="es">Aquí Hay Trabajo</title>
     <desc lang="es">Programa sobre la actualidad del mundo laboral, con información sobre ofertas de empleo, becas y cursos de formación.</desc>
-    <url>https://www.rtve.es/pr/1542</url>
-    <icon src="https://img.rtve.es/p/1542/imgportada?w=400" />
+    <url>https://www.rtve.es/v/17363630</url>
+    <icon src="https://img.rtve.es/v/17363630?w=400" />
   </programme>
   <programme start="20261217093800 +0100" stop="20261217094500 +0100" channel="Clan.Internacional.es">
     <title lang="es">Kambu : Grey quiere ser nubeballena</title>
@@ -3211,8 +2645,8 @@
   <programme start="20261217095500 +0100" stop="20261217105500 +0100" channel="La.2.es">
     <title lang="es">La Aventura Del Saber</title>
     <desc lang="es">Hablamos de ciencia navideña y contamos la historia de Ida Pfeiffer.</desc>
-    <url>https://www.rtve.es/pr/1637</url>
-    <icon src="https://img.rtve.es/p/1637/imgportada?w=400" />
+    <url>https://www.rtve.es/v/17363756</url>
+    <icon src="https://img.rtve.es/v/17363756?w=400" />
   </programme>
   <programme start="20261217100500 +0100" stop="20261217101600 +0100" channel="Clan.Internacional.es">
     <title lang="es">Gormiti : La batalla por el Elestar</title>
@@ -3255,14 +2689,14 @@
   <programme start="20261217103500 +0100" stop="20261217110000 +0100" channel="Canal.24.h.es">
     <title lang="es">Diario 24</title>
     <desc lang="es">ESPACIO DE INFORMACIÓN NACIONAL E INTERNACIONAL</desc>
-    <url>https://www.rtve.es/pr/120150</url>
-    <icon src="https://img.rtve.es/p/120150/imgportada?w=400" />
+    <url>https://www.rtve.es/v/17364336</url>
+    <icon src="https://img.rtve.es/v/17364336?w=400" />
   </programme>
   <programme start="20261217103500 +0100" stop="20261217135500 +0100" channel="La.1.es">
     <title lang="es">Mañaneros 360</title>
     <desc lang="es">Mañaneros es el magacine matinal de entretenimiento de TVE, que recoge la actualidad con rigor y en tiempo real.</desc>
-    <url>https://www.rtve.es/pr/175650</url>
-    <icon src="https://img.rtve.es/p/175650/imgportada?w=400" />
+    <url>https://www.rtve.es/v/17364456</url>
+    <icon src="https://img.rtve.es/v/17364456?w=400" />
   </programme>
   <programme start="20261217103500 +0100" stop="20261217113500 +0100" channel="Star.es">
     <title lang="es">La Promesa</title>
@@ -3273,8 +2707,8 @@
   <programme start="20261217103500 +0100" stop="20261217142000 +0100" channel="TVE.Internacional.es">
     <title lang="es">Mañaneros 360</title>
     <desc lang="es">Mañaneros es el magacine matinal de entretenimiento de TVE,  que recoge la actualidad con rigor y en tiempo real.</desc>
-    <url>https://www.rtve.es/pr/175650</url>
-    <icon src="https://img.rtve.es/p/175650?w=100" />
+    <url>https://www.rtve.es/v/17364456</url>
+    <icon src="https://img.rtve.es/v/17364456?w=100" />
   </programme>
   <programme start="20261217103900 +0100" stop="20261217105400 +0100" channel="Clan.Internacional.es">
     <title lang="es">Monstruos y Piratas</title>
@@ -3293,6 +2727,8 @@
   <programme start="20261217105000 +0100" stop="20261217110500 +0100" channel="Teledeporte.es">
     <title lang="es">Gimnasia Acont Fed Española 2026 Resumenes</title>
     <desc lang="es">Gimnasia. Acontecimientos Federación Española 2026.</desc>
+    <url>https://www.rtve.es/v/17363796</url>
+    <icon src="https://img.rtve.es/v/17363796?w=400" />
   </programme>
   <programme start="20261217105400 +0100" stop="20261217110100 +0100" channel="Clan.Internacional.es">
     <title lang="es">Cleo : Cleo, la espía</title>
@@ -3305,8 +2741,8 @@
   <programme start="20261217110000 +0100" stop="20261217140000 +0100" channel="Canal.24.h.es">
     <title lang="es">Diario 24</title>
     <desc lang="es">ESPACIO DE INFORMACIÓN NACIONAL E INTERNACIONAL</desc>
-    <url>https://www.rtve.es/pr/120150</url>
-    <icon src="https://img.rtve.es/p/120150/imgportada?w=400" />
+    <url>https://www.rtve.es/v/17364336</url>
+    <icon src="https://img.rtve.es/v/17364336?w=400" />
   </programme>
   <programme start="20261217110100 +0100" stop="20261217110900 +0100" channel="Clan.Internacional.es">
     <title lang="es">Cleo : Abre los ojos</title>
@@ -3316,8 +2752,8 @@
   <programme start="20261217110500 +0100" stop="20261217111000 +0100" channel="Teledeporte.es">
     <title lang="es">Deporte Adaptado Acont Feddf 2026 Reportajes</title>
     <desc lang="es">DEPORTE ADAPTADO ACONT FEDDF 2026 REPORTAJES</desc>
-    <url>https://www.rtve.es/pr/176210</url>
-    <icon src="https://img.rtve.es/p/176210/imgportada?w=400" />
+    <url>https://www.rtve.es/v/17363833</url>
+    <icon src="https://img.rtve.es/v/17363833?w=400" />
   </programme>
   <programme start="20261217110700 +0100" stop="20261217112800 +0100" channel="Clan.es">
     <title lang="es">Academia Unicornio</title>
@@ -3339,6 +2775,8 @@
   <programme start="20261217111000 +0100" stop="20261217113000 +0100" channel="Teledeporte.es">
     <title lang="es">Triatlon Acont Federacion Española 2026 Reportajes</title>
     <desc lang="es">Triatlón. Acontecimientos Federación Española 2026.</desc>
+    <url>https://www.rtve.es/v/17363872</url>
+    <icon src="https://img.rtve.es/v/17363872?w=400" />
   </programme>
   <programme start="20261217111600 +0100" stop="20261217112300 +0100" channel="Clan.Internacional.es">
     <title lang="es">Momonsters : Robots</title>
@@ -3403,6 +2841,8 @@
   <programme start="20261217120000 +0100" stop="20261217133500 +0100" channel="La.2.es">
     <title lang="es">El Western De La 2 Fuerte Perdido</title>
     <desc lang="es">Paul Driscoll, superviviente de una caravana de colonos refugiada, ante el acoso de los apaches, en un fuerte abandonado, es acusado de traición.</desc>
+    <url>https://www.rtve.es/v/4201228</url>
+    <icon src="https://img.rtve.es/v/4201228?w=400" />
   </programme>
   <programme start="20261217121100 +0100" stop="20261217122200 +0100" channel="Clan.es">
     <title lang="es">Isadora Moon</title>
@@ -3535,14 +2975,14 @@
   <programme start="20261217142000 +0100" stop="20261217145500 +0100" channel="La.1.es">
     <title lang="es">Mañaneros 360</title>
     <desc lang="es">Mañaneros es el magacine matinal de entretenimiento de TVE, que recoge la actualidad con rigor y en tiempo real.</desc>
-    <url>https://www.rtve.es/pr/175650</url>
-    <icon src="https://img.rtve.es/p/175650/imgportada?w=400" />
+    <url>https://www.rtve.es/v/17364456</url>
+    <icon src="https://img.rtve.es/v/17364456?w=400" />
   </programme>
   <programme start="20261217142000 +0100" stop="20261217145500 +0100" channel="TVE.Internacional.es">
     <title lang="es">Mañaneros 360</title>
     <desc lang="es">Mañaneros es el magacine matinal de entretenimiento de TVE,  que recoge la actualidad con rigor y en tiempo real.</desc>
-    <url>https://www.rtve.es/pr/175650</url>
-    <icon src="https://img.rtve.es/p/175650?w=100" />
+    <url>https://www.rtve.es/v/17364456</url>
+    <icon src="https://img.rtve.es/v/17364456?w=100" />
   </programme>
   <programme start="20261217142000 +0100" stop="20261217150000 +0100" channel="Teledeporte.es">
     <title lang="es">Estadio 2</title>
@@ -3584,14 +3024,14 @@
   <programme start="20261217145500 +0100" stop="20261217153200 +0100" channel="Canal.24.h.es">
     <title lang="es">Telediario 1</title>
     <desc lang="es">ESPACIO DE INFORMACIÓN DIARIA, EN DIRECTO</desc>
-    <url>https://www.rtve.es/pr/45030</url>
-    <icon src="https://img.rtve.es/p/45030/imgportada?w=400" />
+    <url>https://www.rtve.es/v/17364576</url>
+    <icon src="https://img.rtve.es/v/17364576?w=400" />
   </programme>
   <programme start="20261217145500 +0100" stop="20261217153000 +0100" channel="La.1.es">
     <title lang="es">Telediario 1</title>
     <desc lang="es">ESPACIO DE INFORMACIÓN DIARIA, EN DIRECTO</desc>
-    <url>https://www.rtve.es/pr/45030</url>
-    <icon src="https://img.rtve.es/p/45030/imgportada?w=400" />
+    <url>https://www.rtve.es/v/17364576</url>
+    <icon src="https://img.rtve.es/v/17364576?w=400" />
   </programme>
   <programme start="20261217145500 +0100" stop="20261217155500 +0100" channel="Star.es">
     <title lang="es">Acacias, 38</title>
@@ -3602,8 +3042,8 @@
   <programme start="20261217145500 +0100" stop="20261217153000 +0100" channel="TVE.Internacional.es">
     <title lang="es">Telediario 1</title>
     <desc lang="es">ESPACIO DE INFORMACIÓN DIARIA, EN DIRECTO</desc>
-    <url>https://www.rtve.es/pr/45030</url>
-    <icon src="https://img.rtve.es/p/45030?w=100" />
+    <url>https://www.rtve.es/v/17364576</url>
+    <icon src="https://img.rtve.es/v/17364576?w=100" />
   </programme>
   <programme start="20261217145800 +0100" stop="20261217151300 +0100" channel="Clan.Internacional.es">
     <title lang="es">Invention Story</title>
@@ -3663,8 +3103,8 @@
   <programme start="20261217153500 +0100" stop="20261217154000 +0100" channel="La.1.es">
     <title lang="es">El Tiempo</title>
     <desc lang="es">ESPACIO DE INFORMACIÓN METEOROLÓGICA</desc>
-    <url>https://www.rtve.es/pr/821</url>
-    <icon src="https://img.rtve.es/p/821/imgportada?w=400" />
+    <url>https://www.rtve.es/v/17364596</url>
+    <icon src="https://img.rtve.es/v/17364596?w=400" />
   </programme>
   <programme start="20261217153500 +0100" stop="20261217162500 +0100" channel="La.2.es">
     <title lang="es">Saber Y Ganar</title>
@@ -3675,8 +3115,8 @@
   <programme start="20261217153500 +0100" stop="20261217154000 +0100" channel="TVE.Internacional.es">
     <title lang="es">El Tiempo</title>
     <desc lang="es">ESPACIO DE INFORMACIÓN METEOROLÓGICA</desc>
-    <url>https://www.rtve.es/pr/821</url>
-    <icon src="https://img.rtve.es/p/821?w=100" />
+    <url>https://www.rtve.es/v/17364596</url>
+    <icon src="https://img.rtve.es/v/17364596?w=100" />
   </programme>
   <programme start="20261217153500 +0100" stop="20261217154000 +0100" channel="Teledeporte.es">
     <title lang="es">Varios Tdp 2026</title>
@@ -3685,8 +3125,8 @@
   <programme start="20261217153800 +0100" stop="20261217154100 +0100" channel="Canal.24.h.es">
     <title lang="es">El Tiempo</title>
     <desc lang="es">ESPACIO DE INFORMACIÓN METEOROLÓGICA</desc>
-    <url>https://www.rtve.es/pr/821</url>
-    <icon src="https://img.rtve.es/p/821/imgportada?w=400" />
+    <url>https://www.rtve.es/v/17364596</url>
+    <icon src="https://img.rtve.es/v/17364596?w=400" />
   </programme>
   <programme start="20261217153800 +0100" stop="20261217154500 +0100" channel="Clan.Internacional.es">
     <title lang="es">Kambu : Grey quiere ser nubeballena</title>
@@ -3848,8 +3288,8 @@
   <programme start="20261217170000 +0100" stop="20261217200000 +0100" channel="Canal.24.h.es">
     <title lang="es">La Tarde En 24h</title>
     <desc lang="es">INFORMATIVO EN DIRECTO DE NOTICIAS ENTREVISTAS Y REPORTAJES CON DEDICACIÓN ESPECIAL A LA ECONOMÍA, INTERNACIONAL, CULTURA Y DEPORTE</desc>
-    <url>https://www.rtve.es/pr/30870</url>
-    <icon src="https://img.rtve.es/p/30870/imgportada?w=400" />
+    <url>https://www.rtve.es/v/17364987</url>
+    <icon src="https://img.rtve.es/v/17364987?w=400" />
   </programme>
   <programme start="20261217170000 +0100" stop="20261217171000 +0100" channel="Teledeporte.es">
     <title lang="es">Varios Tdp 2026</title>
@@ -3888,8 +3328,8 @@
   <programme start="20261217172000 +0100" stop="20261217175000 +0100" channel="La.2.es">
     <title lang="es">Grandes Documentales Asesinos Salvajes</title>
     <desc lang="es">Fuera de la vista, pero nunca fuera de la mente, estos letales y sigilosos depredadores son maestros del esconditE.</desc>
-    <url>https://www.rtve.es/pr/1032566</url>
-    <icon src="https://img.rtve.es/p/1032566/imgportada?w=400" />
+    <url>https://www.rtve.es/v/17365052</url>
+    <icon src="https://img.rtve.es/v/17365052?w=400" />
   </programme>
   <programme start="20261217172000 +0100" stop="20261217175500 +0100" channel="Teledeporte.es">
     <title lang="es">Jjoo Objetivo Los Angeles 2028</title>
@@ -3942,8 +3382,8 @@
   <programme start="20261217175000 +0100" stop="20261217184000 +0100" channel="La.1.es">
     <title lang="es">Valle Salvaje</title>
     <desc lang="es">La Temporada 4 de Valle Salvaje se centra en la nueva vida de Rafael como padre viudo y en los intentos de José Luis por recuperar su ducado.</desc>
-    <url>https://www.rtve.es/pr/1000665</url>
-    <icon src="https://img.rtve.es/p/1000665/imgportada?w=400" />
+    <url>https://www.rtve.es/v/17357441</url>
+    <icon src="https://img.rtve.es/v/17357441?w=400" />
   </programme>
   <programme start="20261217175000 +0100" stop="20261217195000 +0100" channel="La.2.es">
     <title lang="es">Malas Lenguas</title>
@@ -4015,8 +3455,8 @@
   <programme start="20261217184000 +0100" stop="20261217194500 +0100" channel="La.1.es">
     <title lang="es">La Promesa</title>
     <desc lang="es">En el valle de los Pedroches, el palacio de La Promesa, propiedad del Marquesado de Luján, enfrenta su peor momento.</desc>
-    <url>https://www.rtve.es/pr/169690</url>
-    <icon src="https://img.rtve.es/p/169690/imgportada?w=400" />
+    <url>https://www.rtve.es/v/17357522</url>
+    <icon src="https://img.rtve.es/v/17357522?w=400" />
   </programme>
   <programme start="20261217184300 +0100" stop="20261217191300 +0100" channel="Clan.Internacional.es">
     <title lang="es">Aprendemos en Clan</title>
@@ -4064,7 +3504,7 @@
   <programme start="20261217193600 +0100" stop="20261217195800 +0100" channel="Clan.es">
     <title lang="es">Una Casa De Locos</title>
     <desc lang="es">Para Halloween, Lincoln y Clyde han encontrado un barrio elegante para hacer realidad sus sueños de conseguir chocolatinas grandes gratis.</desc>
-    <url>https://www.rtve.es/pr/131930</url>
+    <url>https://www.rtve.es/play/clan/directo/</url>
     <icon src="https://img.rtve.es/p/131930/imgportada?w=400" />
   </programme>
   <programme start="20261217193700 +0100" stop="20261217195000 +0100" channel="Clan.Internacional.es">
@@ -4075,8 +3515,8 @@
   <programme start="20261217194000 +0100" stop="20261217194700 +0100" channel="Teledeporte.es">
     <title lang="es">La Tarde En 24h</title>
     <desc lang="es">INFORMATIVO EN DIRECTO DE NOTICIAS ENTREVISTAS Y REPORTAJES CON DEDICACIÓN ESPECIAL A LA ECONOMÍA, INTERNACIONAL, CULTURA Y DEPORTE</desc>
-    <url>https://www.rtve.es/pr/30870</url>
-    <icon src="https://img.rtve.es/p/30870/imgportada?w=400" />
+    <url>https://www.rtve.es/v/17364987</url>
+    <icon src="https://img.rtve.es/v/17364987?w=400" />
   </programme>
   <programme start="20261217194500 +0100" stop="20261217202500 +0100" channel="La.1.es">
     <title lang="es">Malas Lenguas</title>
@@ -4604,7 +4044,7 @@
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808616_f3d5871a06e244291fadd8897c8e7c10.jpg" />
   </programme>
   <programme start="20261218013200 +0100" stop="20261218013500 +0100" channel="TVE.Internacional.es">
-    <title lang="es">Ajuste Esto Es Espana Benasque</title>
+    <title lang="es">Esto Es Espana Benasque</title>
     <icon src="https://img.rtve.es/css/rtveplay.2021/i/iconos/iconguiamas.svg" />
   </programme>
   <programme start="20261218013500 +0100" stop="20261218015500 +0100" channel="La.2.es">
@@ -4841,6 +4281,10 @@
     <url>https://www.rtve.es/v/17107583</url>
     <icon src="https://img.rtve.es/v/17107583?w=100" />
   </programme>
+  <programme start="20261218044500 +0100" stop="20261218060000 +0100" channel="Teledeporte.es">
+    <title lang="es">Hockey Hierba Acont Fed Española 2026 Transm</title>
+    <desc lang="es">Hockey Hierba. Acontecimientos Federación Española 2026.</desc>
+  </programme>
   <programme start="20261218045300 +0100" stop="20261218050100 +0100" channel="Clan.Internacional.es">
     <title lang="es">Cleo : Cleo, la espía</title>
     <desc lang="es">Cleo ha descubierto unos nuevos lentes muy grandes que acercan las cosas que están muy lejos.</desc>
@@ -4967,6 +4411,13 @@
     <url>https://www.rtve.es/v/17354810</url>
     <icon src="https://img.rtve.es/v/17354810?w=400" />
   </programme>
+  <programme start="20261218060000 +0100" stop="20261218061000 +0100" channel="Teledeporte.es">
+    <title lang="es">Hockey Hierba</title>
+  </programme>
+  <programme start="20261218061000 +0100" stop="20261218075000 +0100" channel="Teledeporte.es">
+    <title lang="es">Baloncesto Champions League Baskets Bonn -Joventut</title>
+    <desc lang="es">BALONCESTO CHAMPIONS LEGAUE TEMPORADA 2026/2027</desc>
+  </programme>
   <programme start="20261218062900 +0100" stop="20261218063600 +0100" channel="Clan.Internacional.es">
     <title lang="es">Los Wawies : ¿Dónde estará Aca?</title>
     <desc lang="es">Sobrevolando Filipinas, Sha observa unas medusas y de repente aparece un grupo de ellas. A Bow y Tok les dan miedo estos extraños animales.</desc>
@@ -5069,6 +4520,10 @@
     <url>https://www.rtve.es/pr/131790</url>
     <icon src="https://img.rtve.es/p/131790?w=100" />
   </programme>
+  <programme start="20261218075000 +0100" stop="20261218091000 +0100" channel="Teledeporte.es">
+    <title lang="es">Futbol Sala Seleccion Fem España-Portugal</title>
+    <desc lang="es">FUTBOL SALA SELECCION ESPAÑOLA FEMENINA Y MASCULINA</desc>
+  </programme>
   <programme start="20261218075100 +0100" stop="20261218080200 +0100" channel="Clan.Internacional.es">
     <title lang="es">Polinópolis</title>
     <desc lang="es">En Polinópolis, un grupo increíblemente diverso de amigos se enfrenta a sus primeras experiencias en la vida... ¡Y de las maneras más extrañas e inesperadas!</desc>
@@ -5126,6 +4581,16 @@
     <desc lang="es">En un bosque mágico cerca de un pueblo llamado Zanahoria, un creativo y reflexivo zorro crea inventos originales que están relacionados con distintos ámbitos de la vida diaria.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/59/12591073_7B36BEF5E8587124.jpg" />
   </programme>
+  <programme start="20261218091000 +0100" stop="20261218091500 +0100" channel="Teledeporte.es">
+    <title lang="es">Telediario Matinal</title>
+    <desc lang="es">ESPACIO DE INFORMACIÓN DIARIA EN DIRECTO</desc>
+    <url>https://www.rtve.es/pr/135931</url>
+    <icon src="https://img.rtve.es/p/135931/imgportada?w=400" />
+  </programme>
+  <programme start="20261218091500 +0100" stop="20261218093000 +0100" channel="Teledeporte.es">
+    <title lang="es">Atletismo Cross Aniversario Patrimonio Mundial</title>
+    <desc lang="es">Atletismo. Temporada ADOC 2026-2027.</desc>
+  </programme>
   <programme start="20261218092000 +0100" stop="20261218093200 +0100" channel="Clan.Internacional.es">
     <title lang="es">Rocky Kwaterner</title>
     <desc lang="es">En el corazón de la Antártida, una expedición descubre a un joven Cromañón atrapado en el hielo. Repatriado a la Academia de Ciencias, el hibernado es extraído del hielo y milagrosamente vuelve a la vida. Es bautizado como Rocky Kwaterner.</desc>
@@ -5137,6 +4602,10 @@
     <url>https://www.rtve.es/pr/1542</url>
     <icon src="https://img.rtve.es/p/1542/imgportada?w=400" />
   </programme>
+  <programme start="20261218093000 +0100" stop="20261218093500 +0100" channel="Teledeporte.es">
+    <title lang="es">Programa Paralimpicos 2026</title>
+    <desc lang="es">Programa "Paralímpicos" 2026</desc>
+  </programme>
   <programme start="20261218093200 +0100" stop="20261218094500 +0100" channel="Clan.Internacional.es">
     <title lang="es">Rocky Kwaterner</title>
     <desc lang="es">En el corazón de la Antártida, una expedición descubre a un joven Cromañón atrapado en el hielo. Repatriado a la Academia de Ciencias, el hibernado es extraído del hielo y milagrosamente vuelve a la vida. Es bautizado como Rocky Kwaterner.</desc>
@@ -5145,6 +4614,12 @@
   <programme start="20261218093500 +0100" stop="20261218094500 +0100" channel="Star.es">
     <title lang="es">Esto Es Espana Aneto</title>
     <icon src="https://img.rtve.es/css/rtveplay.2021/i/iconos/iconguiamas.svg" />
+  </programme>
+  <programme start="20261218093500 +0100" stop="20261218100000 +0100" channel="Teledeporte.es">
+    <title lang="es">Surf Programa Surfing.Es</title>
+    <desc lang="es">Surf. Acontecimientos Federación Española 2026. Reportajes.</desc>
+    <url>https://www.rtve.es/pr/117170</url>
+    <icon src="https://img.rtve.es/p/117170/imgportada?w=400" />
   </programme>
   <programme start="20261218094500 +0100" stop="20261218095200 +0100" channel="Clan.Internacional.es">
     <title lang="es">Kambu : Y yo más</title>
@@ -5164,7 +4639,7 @@
   </programme>
   <programme start="20261218095500 +0100" stop="20261218110000 +0100" channel="La.2.es">
     <title lang="es">Universo Uned</title>
-    <desc lang="es">La huella de Urraca I de León Cartografías del alquiler en el Madrid del siglo XVIII Inteligencias combinadas</desc>
+    <desc lang="es">La huella de Urraca I de León. Cartografías del alquiler en el Madrid del siglo XVIII. Inteligencias combinadas.</desc>
     <url>https://www.rtve.es/pr/1740</url>
     <icon src="https://img.rtve.es/p/1740/imgportada?w=400" />
   </programme>
@@ -5172,6 +4647,12 @@
     <title lang="es">Gormiti : La batalla por el elestar</title>
     <desc lang="es">Ahora en posesión de Elestar, Voidus intenta atacar a Gorm. Ao-Ki intenta detenerlo mientras los Guardianes se preparan para encararse al Darkan.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28809021_8e96b01336fec8a66aefa10c76ae0282.jpg" />
+  </programme>
+  <programme start="20261218100000 +0100" stop="20261218113000 +0100" channel="Teledeporte.es">
+    <title lang="es">Tenis Silla De Ruedas Cto España 1 Semifinal</title>
+    <desc lang="es">Tenis. Acontecimientos Federación Española 2026.</desc>
+    <url>https://www.rtve.es/pr/59196</url>
+    <icon src="https://img.rtve.es/p/59196/imgportada?w=400" />
   </programme>
   <programme start="20261218101300 +0100" stop="20261218102500 +0100" channel="Clan.Internacional.es">
     <title lang="es">Gormiti : El amanecer de los Meka</title>
@@ -5255,6 +4736,12 @@
     <url>https://www.rtve.es/pr/1589</url>
     <icon src="https://img.rtve.es/p/1589/imgportada?w=400" />
   </programme>
+  <programme start="20261218113000 +0100" stop="20261218130000 +0100" channel="Teledeporte.es">
+    <title lang="es">Tenis Silla De Ruedas Cto España 2 Semifinal</title>
+    <desc lang="es">Tenis. Acontecimientos Federación Española 2026.</desc>
+    <url>https://www.rtve.es/pr/59196</url>
+    <icon src="https://img.rtve.es/p/59196/imgportada?w=400" />
+  </programme>
   <programme start="20261218113100 +0100" stop="20261218113900 +0100" channel="Clan.Internacional.es">
     <title lang="es">Croco doc</title>
     <desc lang="es">Serie que enseña a conocer las enfermedades y a vivir con tranquilidad la experiencia de ir al doctor. En Zoolandia, un pueblo habitado por animales, cuando los vecinos se enferman, acuden a consulta con un simpático doctor cocodrilo.</desc>
@@ -5306,6 +4793,10 @@
     <desc lang="es">Programa dirigido a los niños, para que sigan aprendiendo desde casa y puedan afrontar los nuevos retos educativos.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/73/28736078_af15ab4b04238a4bbc1fff287b666569.jpg" />
   </programme>
+  <programme start="20261218130000 +0100" stop="20261218133000 +0100" channel="Teledeporte.es">
+    <title lang="es">Futbol Sorteo Copa Del Rey</title>
+    <desc lang="es">Varios TDP 2026</desc>
+  </programme>
   <programme start="20261218131300 +0100" stop="20261218132500 +0100" channel="Clan.Internacional.es">
     <title lang="es">Bat Pat : ¡Ho! ¡Ho! ¡Ho! Atroz Navidad - parte 2</title>
     <desc lang="es">Bat Pat y los niños se ponen en marcha para encontrar a los renos, pero descubren que los renos no han sido robados. Simplemente, huyeron asustados cuando vieron a Kaya, un dragón mágico.</desc>
@@ -5316,21 +4807,41 @@
     <desc lang="es">Bat Pat y los niños están emocionados porque Alaloca ¡les enseñará a todos cómo surfear! Pero la clase de surf se cancela cuando los niños se encuentran con los restos de un automóvil destruido.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808793_2f67fbef48690116b95771c07a63504e.jpg" />
   </programme>
+  <programme start="20261218133000 +0100" stop="20261218133500 +0100" channel="Teledeporte.es">
+    <title lang="es">Futbol Copa Rey 1/16 Resumen R.Avila - R.Madrid</title>
+    <desc lang="es">Varios TDP 2026</desc>
+  </programme>
   <programme start="20261218133500 +0100" stop="20261218144000 +0100" channel="La.2.es">
     <title lang="es">El Cazador</title>
     <desc lang="es">El Cazador, un formato en el que cuatro concursantes anónimos unen sus conocimientos para ganar al cazador, un auténtico profesional de los concursos</desc>
     <url>https://www.rtve.es/v/16319473</url>
     <icon src="https://img.rtve.es/v/16319473?w=400" />
   </programme>
+  <programme start="20261218133500 +0100" stop="20261218134000 +0100" channel="Teledeporte.es">
+    <title lang="es">Futbol Copa Rey 1/16 Resumen Granada - Athletic</title>
+    <desc lang="es">Varios TDP 2026</desc>
+  </programme>
   <programme start="20261218133700 +0100" stop="20261218135000 +0100" channel="Clan.Internacional.es">
     <title lang="es">Bat Pat : El gato de la mala suerte</title>
     <desc lang="es">Un gato oscuro está causando una serie de eventos desafortunados en la ciudad de Fogville. Bat Pat y los niños intentan encontrar el gato y, en su búsqueda, se encuentran con Gladys, una bruja que está buscando a su gato oscuro desaparecido.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808448_c37376b28e9a208a2d524e95d02a72cb.jpg" />
   </programme>
+  <programme start="20261218134000 +0100" stop="20261218134500 +0100" channel="Teledeporte.es">
+    <title lang="es">Futbol Copa Rey 1/16 Resumen Andorra - Tenerife</title>
+    <desc lang="es">Varios TDP 2026</desc>
+  </programme>
+  <programme start="20261218134500 +0100" stop="20261218135000 +0100" channel="Teledeporte.es">
+    <title lang="es">Futbol Copa Rey 1/16 Resumen Cadiz - R.Sporting</title>
+    <desc lang="es">Varios TDP 2026</desc>
+  </programme>
   <programme start="20261218135000 +0100" stop="20261218140100 +0100" channel="Clan.Internacional.es">
     <title lang="es">Polinópolis</title>
     <desc lang="es">En Polinópolis, un grupo increíblemente diverso de amigos se enfrenta a sus primeras experiencias en la vida... ¡Y de las maneras más extrañas e inesperadas!</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/96/12962965_35B333F1FB8FE76F.jpg" />
+  </programme>
+  <programme start="20261218135000 +0100" stop="20261218135500 +0100" channel="Teledeporte.es">
+    <title lang="es">Futbol Copa Rey 1/16 Resumen Arosa - At Madrid</title>
+    <desc lang="es">Varios TDP 2026</desc>
   </programme>
   <programme start="20261218135500 +0100" stop="20261218142000 +0100" channel="La.1.es">
     <title lang="es">Informativo Territorial 1</title>
@@ -5341,21 +4852,41 @@
     <url>https://www.rtve.es/v/5675244</url>
     <icon src="https://img.rtve.es/v/5675244?w=100" />
   </programme>
+  <programme start="20261218135500 +0100" stop="20261218140000 +0100" channel="Teledeporte.es">
+    <title lang="es">Futbol Copa Rey 1/16 Resumen Reus - Real Sociedad</title>
+    <desc lang="es">Varios TDP 2026</desc>
+  </programme>
   <programme start="20261218140000 +0100" stop="20261218145500 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
     <desc lang="es">INFORMACIÓN CONTINUA 24 HORAS 366 DIAS AL AÑO</desc>
     <url>https://www.rtve.es/pr/46052</url>
     <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
   </programme>
+  <programme start="20261218140000 +0100" stop="20261218140500 +0100" channel="Teledeporte.es">
+    <title lang="es">Futbol Copa Rey 1/16 Resumen Mirandes-Rc Deportivo</title>
+    <desc lang="es">Varios TDP 2026</desc>
+  </programme>
   <programme start="20261218140100 +0100" stop="20261218141200 +0100" channel="Clan.Internacional.es">
     <title lang="es">Polinópolis</title>
     <desc lang="es">En Polinópolis, un grupo increíblemente diverso de amigos se enfrenta a sus primeras experiencias en la vida... ¡Y de las maneras más extrañas e inesperadas!</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/96/12962965_35B333F1FB8FE76F.jpg" />
   </programme>
+  <programme start="20261218140500 +0100" stop="20261218141000 +0100" channel="Teledeporte.es">
+    <title lang="es">Futbol Copa Rey 1/16 Resumen Girona - Depor Alaves</title>
+    <desc lang="es">Varios TDP 2026</desc>
+  </programme>
+  <programme start="20261218141000 +0100" stop="20261218141500 +0100" channel="Teledeporte.es">
+    <title lang="es">Futbol Copa Rey 1/16 Resumen Castellon - Albacete</title>
+    <desc lang="es">Varios TDP 2026</desc>
+  </programme>
   <programme start="20261218141200 +0100" stop="20261218141700 +0100" channel="Clan.Internacional.es">
     <title lang="es">Turu y los Turulecos : Turu y el Funky</title>
     <desc lang="es">Compás no puede dejar de moverse y de buscar distintas cosas que hacer para mantenerse activa sin parar. Ritmo y Turu la miran extrañados, hasta que descubren que tiene pulgas y por eso es incapaz de estar tranquila.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808361_5b229602c641d21f3d1966504e375382.jpg" />
+  </programme>
+  <programme start="20261218141500 +0100" stop="20261218142000 +0100" channel="Teledeporte.es">
+    <title lang="es">Futbol Copa Rey 1/16 Resumen Rayo - Osasuna</title>
+    <desc lang="es">Varios TDP 2026</desc>
   </programme>
   <programme start="20261218141700 +0100" stop="20261218142300 +0100" channel="Clan.Internacional.es">
     <title lang="es">Turu y los Turulecos : Turu a Capela</title>
@@ -5379,6 +4910,10 @@
     <desc lang="es">Mañaneros es el magacine matinal de entretenimiento de TVE,  que recoge la actualidad con rigor y en tiempo real.</desc>
     <url>https://www.rtve.es/pr/175650</url>
     <icon src="https://img.rtve.es/p/175650?w=100" />
+  </programme>
+  <programme start="20261218142000 +0100" stop="20261218150000 +0100" channel="Teledeporte.es">
+    <title lang="es">Estadio 2</title>
+    <desc lang="es">Programa "Estadio 2"</desc>
   </programme>
   <programme start="20261218142300 +0100" stop="20261218143100 +0100" channel="Clan.Internacional.es">
     <title lang="es">La granja feliz : ¡El brócoli gigante!</title>
@@ -5423,6 +4958,10 @@
     <desc lang="es">ESPACIO DE INFORMACIÓN DIARIA, EN DIRECTO</desc>
     <url>https://www.rtve.es/pr/45030</url>
     <icon src="https://img.rtve.es/p/45030?w=100" />
+  </programme>
+  <programme start="20261218150000 +0100" stop="20261218155500 +0100" channel="Teledeporte.es">
+    <title lang="es">Futbol Resumen Copa Rey 1/16 Martes, Mierc, Jueves</title>
+    <desc lang="es">Varios TDP 2026</desc>
   </programme>
   <programme start="20261218150500 +0100" stop="20261218151800 +0100" channel="Clan.Internacional.es">
     <title lang="es">Invention Story</title>
@@ -5501,7 +5040,7 @@
     <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
   </programme>
   <programme start="20261218154200 +0100" stop="20261218155000 +0100" channel="TVE.Internacional.es">
-    <title lang="es">Ajuste Aqui La Tierra Conserva Alca Y Esparrago</title>
+    <title lang="es">Aqui La Tierra Conserva Alca Y Esparrago</title>
     <icon src="https://img.rtve.es/css/rtveplay.2021/i/iconos/iconguiamas.svg" />
   </programme>
   <programme start="20261218154300 +0100" stop="20261218155000 +0100" channel="Clan.Internacional.es">
@@ -5525,6 +5064,10 @@
     <desc lang="es">Magacine de actualidad social y política con secciones de humor y de verificación de noticias falsas.</desc>
     <url>https://www.rtve.es/pr/1001478</url>
     <icon src="https://img.rtve.es/p/1001478?w=100" />
+  </programme>
+  <programme start="20261218155500 +0100" stop="20261218173000 +0100" channel="Teledeporte.es">
+    <title lang="es">Baloncesto Liga U J14 Barça Atletic - Zaragoza</title>
+    <desc lang="es">BALONCESTO LIGA U</desc>
   </programme>
   <programme start="20261218155800 +0100" stop="20261218161100 +0100" channel="Clan.Internacional.es">
     <title lang="es">Gormiti : La batalla por el elestar</title>
@@ -5612,6 +5155,12 @@
     <desc lang="es">Arturo, un niño inglés de 8 años, revela lo que más le gusta: resolver misterios. Los Momonstros se enfrentan a un misterio que deben resolver: las galletas van desapareciendo del plato una a una.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28809098_bc89aa268664bfd60b3f67b7e877fd75.jpg" />
   </programme>
+  <programme start="20261218173000 +0100" stop="20261218174000 +0100" channel="Teledeporte.es">
+    <title lang="es">Deportes 1</title>
+    <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
+    <url>https://www.rtve.es/pr/1030539</url>
+    <icon src="https://img.rtve.es/p/1030539/imgportada?w=400" />
+  </programme>
   <programme start="20261218173200 +0100" stop="20261218173900 +0100" channel="Clan.Internacional.es">
     <title lang="es">Croco doc</title>
     <desc lang="es">Serie que enseña a conocer las enfermedades y a vivir con tranquilidad la experiencia de ir al doctor. En Zoolandia, un pueblo habitado por animales, cuando los vecinos se enferman, acuden a consulta con un simpático doctor cocodrilo.</desc>
@@ -5621,6 +5170,12 @@
     <title lang="es">Croco doc</title>
     <desc lang="es">Serie que enseña a conocer las enfermedades y a vivir con tranquilidad la experiencia de ir al doctor. En Zoolandia, un pueblo habitado por animales, cuando los vecinos se enferman, acuden a consulta con un simpático doctor cocodrilo.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/74/28741779_5e33a9231aea746f0296b1a462b4bac8.jpg" />
+  </programme>
+  <programme start="20261218174000 +0100" stop="20261218191000 +0100" channel="Teledeporte.es">
+    <title lang="es">Balonmano Cto Europa Femenino 1a Semifinal</title>
+    <desc lang="es">BALONMANO CTO EUROPA FEMENINO 2026</desc>
+    <url>https://www.rtve.es/pr/121710</url>
+    <icon src="https://img.rtve.es/p/121710/imgportada?w=400" />
   </programme>
   <programme start="20261218174700 +0100" stop="20261218180000 +0100" channel="Clan.Internacional.es">
     <title lang="es">El mundo de Pau</title>
@@ -5683,6 +5238,10 @@
     <url>https://www.rtve.es/v/17358973</url>
     <icon src="https://img.rtve.es/v/17358973?w=100" />
   </programme>
+  <programme start="20261218191000 +0100" stop="20261218192000 +0100" channel="Teledeporte.es">
+    <title lang="es">Baloncesto Liga U J14 Barça Atletic - Zaragoza</title>
+    <desc lang="es">BALONCESTO LIGA U</desc>
+  </programme>
   <programme start="20261218191300 +0100" stop="20261218192500 +0100" channel="Clan.Internacional.es">
     <title lang="es">Bat Pat : Los vampiros solo quieren divertirse</title>
     <desc lang="es">Cuando la nueva diadema rosa de Rebecca que le regaló su madre desaparece, Bat Pat y los niños piensan que la perdió a propósito para no usarla. Para sorpresa de todos, resulta que la cogió una joven vampira a la que le gustan las prendas rosas.</desc>
@@ -5694,10 +5253,22 @@
     <url>https://www.rtve.es/v/17115211</url>
     <icon src="https://img.rtve.es/v/17115211?w=100" />
   </programme>
+  <programme start="20261218192000 +0100" stop="20261218193000 +0100" channel="Teledeporte.es">
+    <title lang="es">La Tarde En 24h</title>
+    <desc lang="es">INFORMATIVO EN DIRECTO DE NOTICIAS ENTREVISTAS Y REPORTAJES CON DEDICACIÓN ESPECIAL A LA ECONOMÍA, INTERNACIONAL, CULTURA Y DEPORTE</desc>
+    <url>https://www.rtve.es/pr/30870</url>
+    <icon src="https://img.rtve.es/p/30870/imgportada?w=400" />
+  </programme>
   <programme start="20261218192500 +0100" stop="20261218193700 +0100" channel="Clan.Internacional.es">
     <title lang="es">Bat Pat : Perdida en la oscuridad</title>
     <desc lang="es">Durante una excursión con la escuela, Rex cuenta la aterradora historia del "Hombre Ceniza", una misteriosa criatura que vive en el bosque. Rebecca está decidida a averiguar si la historia es cierta y trata de invocar al Hombre Ceniza.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808785_0ee87d8d8fd1e36f0afa7a19b7d92922.jpg" />
+  </programme>
+  <programme start="20261218193000 +0100" stop="20261218202500 +0100" channel="Teledeporte.es">
+    <title lang="es">Natacion Copa España Clubes Div Honor Vespertina</title>
+    <desc lang="es">Natación.</desc>
+    <url>https://www.rtve.es/pr/59210</url>
+    <icon src="https://img.rtve.es/p/59210/imgportada?w=400" />
   </programme>
   <programme start="20261218193700 +0100" stop="20261218195000 +0100" channel="Clan.Internacional.es">
     <title lang="es">Bat Pat : Rap monstruoso/elegante</title>
@@ -5765,9 +5336,15 @@
     <url>https://www.rtve.es/pr/76970</url>
     <icon src="https://img.rtve.es/p/76970/imgportada?w=400" />
   </programme>
-  <programme start="20261218202500 +0100" stop="20261218210000 +0100" channel="La.2.es">
+  <programme start="20261218202500 +0100" stop="20261218210500 +0100" channel="La.2.es">
     <title lang="es">Trivial Pursuit</title>
     <desc lang="es">Nueva temporada de Trivial Pursuit: cuatro concursantes, las seis categorías del juego de siempre y una batalla por conquistar el centro del tablero.</desc>
+  </programme>
+  <programme start="20261218202500 +0100" stop="20261218215500 +0100" channel="Teledeporte.es">
+    <title lang="es">Balonmano Cto Europa Femenino 2a Semifinal</title>
+    <desc lang="es">BALONMANO CTO EUROPA FEMENINO 2026</desc>
+    <url>https://www.rtve.es/pr/121710</url>
+    <icon src="https://img.rtve.es/p/121710/imgportada?w=400" />
   </programme>
   <programme start="20261218202700 +0100" stop="20261218205800 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
@@ -5814,14 +5391,14 @@
     <url>https://www.rtve.es/pr/135930</url>
     <icon src="https://img.rtve.es/p/135930/imgportada?w=400" />
   </programme>
-  <programme start="20261218210000 +0100" stop="20261218213000 +0100" channel="La.2.es">
-    <title lang="es">Trivial Pursuit</title>
-    <desc lang="es">Nueva temporada de Trivial Pursuit: cuatro concursantes, las seis categorías del juego de siempre y una batalla por conquistar el centro del tablero.</desc>
-  </programme>
   <programme start="20261218210200 +0100" stop="20261218211000 +0100" channel="Clan.Internacional.es">
     <title lang="es">Suckers</title>
     <desc lang="es">Esta serie animada cuenta la historia de Travis, un muñeco travieso que vive en el cristal trasero de un automóvil, Travis vive divertidas aventuras mientras viaja por diferentes escenarios en compañía de otros "Suckers".</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/22/29/22291981_981569bf7ebfb3569a40c004dc5d1417.jpg" />
+  </programme>
+  <programme start="20261218210500 +0100" stop="20261218213500 +0100" channel="La.2.es">
+    <title lang="es">Trivial Pursuit</title>
+    <desc lang="es">Nueva temporada de Trivial Pursuit: cuatro concursantes, las seis categorías del juego de siempre y una batalla por conquistar el centro del tablero.</desc>
   </programme>
   <programme start="20261218211000 +0100" stop="20261218212200 +0100" channel="Clan.Internacional.es">
     <title lang="es">Rocky Kwaterner</title>
@@ -5839,16 +5416,16 @@
     <desc lang="es">En el corazón de la Antártida, una expedición descubre a un joven Cromañón atrapado en el hielo. Repatriado a la Academia de Ciencias, el hibernado es extraído del hielo y milagrosamente vuelve a la vida. Es bautizado como Rocky Kwaterner.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/19/73/19731279_2CDA5C2588F6FA62.jpg" />
   </programme>
-  <programme start="20261218213000 +0100" stop="20261218220500 +0100" channel="La.2.es">
-    <title lang="es">Cifras Y Letras</title>
-    <desc lang="es">Concurso cifras y letras.</desc>
-    <url>https://www.rtve.es/v/17038860</url>
-    <icon src="https://img.rtve.es/v/17038860?w=400" />
-  </programme>
   <programme start="20261218213500 +0100" stop="20261218214200 +0100" channel="Clan.Internacional.es">
     <title lang="es">Kambu : Las gafas extraterrestres</title>
     <desc lang="es">En la Isla Misteriosa, no solo Dumb recibe regalos raros. Parece que Rober y Robbie se han portado bien últimamente y Kambu les lleva unas gafas muy especiales.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/54/28544312_d74decc900a27f5135e8f7171867f9f7.jpg" />
+  </programme>
+  <programme start="20261218213500 +0100" stop="20261218221000 +0100" channel="La.2.es">
+    <title lang="es">Cifras Y Letras</title>
+    <desc lang="es">Concurso cifras y letras.</desc>
+    <url>https://www.rtve.es/v/17038860</url>
+    <icon src="https://img.rtve.es/v/17038860?w=400" />
   </programme>
   <programme start="20261218214200 +0100" stop="20261218215000 +0100" channel="Clan.Internacional.es">
     <title lang="es">Kambu : Artista por un día</title>
@@ -5890,6 +5467,10 @@
     <url>https://www.rtve.es/v/17350849</url>
     <icon src="https://img.rtve.es/v/17350849?w=100" />
   </programme>
+  <programme start="20261218215500 +0100" stop="20261218220000 +0100" channel="Teledeporte.es">
+    <title lang="es">Futbol Copa Rey 1/16 Resumen R.Avila - R.Madrid</title>
+    <desc lang="es">Varios TDP 2026</desc>
+  </programme>
   <programme start="20261218220000 +0100" stop="20261218223000 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
     <desc lang="es">INFORMACIÓN CONTINUA 24 HORAS 366 DIAS AL AÑO</desc>
@@ -5902,22 +5483,29 @@
     <url>https://www.rtve.es/pr/1031180</url>
     <icon src="https://img.rtve.es/p/1031180/imgportada?w=400" />
   </programme>
+  <programme start="20261218220000 +0100" stop="20261218220500 +0100" channel="Teledeporte.es">
+    <title lang="es">Futbol Copa Rey 1/16 Resumen Granada - Athletic</title>
+    <desc lang="es">Varios TDP 2026</desc>
+  </programme>
   <programme start="20261218220100 +0100" stop="20261218221400 +0100" channel="Clan.Internacional.es">
     <title lang="es">Gormiti : La primera guía</title>
     <desc lang="es">Trek necesita activar una guía para llamar al Caballero Meka de la Roca, pero la guía puede convertir el suelo en arenas movedizas.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808579_a08daadabaaf8d94f75fb66ee2acf254.jpg" />
-  </programme>
-  <programme start="20261218220500 +0100" stop="20261218223500 +0100" channel="La.2.es">
-    <title lang="es">Cifras Y Letras</title>
-    <desc lang="es">Concurso cifras y letras.</desc>
-    <url>https://www.rtve.es/pr/117610</url>
-    <icon src="https://img.rtve.es/p/117610/imgportada?w=400" />
   </programme>
   <programme start="20261218220500 +0100" stop="20261218230000 +0100" channel="Star.es">
     <title lang="es">Me Meto En Un Jardin</title>
     <desc lang="es">Mercedes Milá conoce a Álex Txikon en Azpeitia, visita su museo y viaja a Oiartzun, donde descubre Luur Garden junto a Iñigo Segurola.</desc>
     <url>https://www.rtve.es/v/17107583</url>
     <icon src="https://img.rtve.es/v/17107583?w=100" />
+  </programme>
+  <programme start="20261218220500 +0100" stop="20261218234500 +0100" channel="Teledeporte.es">
+    <title lang="es">Futbol Pendiente De Programacion</title>
+  </programme>
+  <programme start="20261218221000 +0100" stop="20261218224000 +0100" channel="La.2.es">
+    <title lang="es">Cifras Y Letras</title>
+    <desc lang="es">Concurso cifras y letras.</desc>
+    <url>https://www.rtve.es/pr/117610</url>
+    <icon src="https://img.rtve.es/p/117610/imgportada?w=400" />
   </programme>
   <programme start="20261218221400 +0100" stop="20261218222500 +0100" channel="Clan.Internacional.es">
     <title lang="es">Mis vecinos reales : Cita real</title>
@@ -5941,16 +5529,16 @@
     <url>https://www.rtve.es/pr/45250</url>
     <icon src="https://img.rtve.es/p/45250/imgportada?w=400" />
   </programme>
-  <programme start="20261218223500 +0100" stop="20261218230500 +0100" channel="La.2.es">
-    <title lang="es">Plano General</title>
-    <desc lang="es">La filósofa, ensayista, catedrática e intelectual Adela Cortina, en 'Plano General'.</desc>
-    <url>https://www.rtve.es/pr/148650</url>
-    <icon src="https://img.rtve.es/p/148650/imgportada?w=400" />
-  </programme>
   <programme start="20261218223700 +0100" stop="20261218225200 +0100" channel="Clan.Internacional.es">
     <title lang="es">Monstruos y Piratas</title>
     <desc lang="es">Tesoros escondidos, islas misteriosas, mapas indescifrables y criaturas cómicas.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/20/06/20062385_445EF0715C786496.jpg" />
+  </programme>
+  <programme start="20261218224000 +0100" stop="20261218231000 +0100" channel="La.2.es">
+    <title lang="es">Plano General</title>
+    <desc lang="es">La filósofa, ensayista, catedrática e intelectual Adela Cortina, en 'Plano General'.</desc>
+    <url>https://www.rtve.es/pr/148650</url>
+    <icon src="https://img.rtve.es/p/148650/imgportada?w=400" />
   </programme>
   <programme start="20261218225200 +0100" stop="20261218225900 +0100" channel="Clan.Internacional.es">
     <title lang="es">Cleo : El círculo y los sentidos</title>
@@ -5986,14 +5574,14 @@
     <url>https://www.rtve.es/pr/1031180</url>
     <icon src="https://img.rtve.es/p/1031180/imgportada?w=400" />
   </programme>
-  <programme start="20261218230500 +0100" stop="20261219005500 +0100" channel="La.2.es">
-    <title lang="es">El Cine De La 2 Yo Capitan</title>
-    <desc lang="es">Seydou y su primo Moussa son dos adolescentes que viven en un pequeño y humilde pueblo de Senegal, y que sueñan con poder ir a Europa.</desc>
-  </programme>
   <programme start="20261218230700 +0100" stop="20261218231500 +0100" channel="Clan.Internacional.es">
     <title lang="es">Tutu : Selfie</title>
     <desc lang="es">Tutu tiene un problema, un reto y una tarea al aprender qué es una selfi.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808824_c38efce58592bcebfa402876d3837dfe.jpg" />
+  </programme>
+  <programme start="20261218231000 +0100" stop="20261219010000 +0100" channel="La.2.es">
+    <title lang="es">El Cine De La 2 Yo Capitan</title>
+    <desc lang="es">Seydou y su primo Moussa son dos adolescentes que viven en un pequeño y humilde pueblo de Senegal, y que sueñan con poder ir a Europa.</desc>
   </programme>
   <programme start="20261218231500 +0100" stop="20261218232200 +0100" channel="Clan.Internacional.es">
     <title lang="es">Momonsters : Hacer fotos</title>
@@ -6024,6 +5612,9 @@
     <title lang="es">Croco doc</title>
     <desc lang="es">Serie que enseña a conocer las enfermedades y a vivir con tranquilidad la experiencia de ir al doctor. En Zoolandia, un pueblo habitado por animales, cuando los vecinos se enferman, acuden a consulta con un simpático doctor cocodrilo.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/74/28741779_5e33a9231aea746f0296b1a462b4bac8.jpg" />
+  </programme>
+  <programme start="20261218234500 +0100" stop="20261219010000 +0100" channel="Teledeporte.es">
+    <title lang="es">Programa Pendiente De Programacion</title>
   </programme>
   <programme start="20261218234600 +0100" stop="20261219000000 +0100" channel="Clan.Internacional.es">
     <title lang="es">El mundo de Pau</title>
@@ -6080,23 +5671,29 @@
     <desc lang="es">Programa dirigido a los niños, para que sigan aprendiendo desde casa y puedan afrontar los nuevos retos educativos.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/73/28736078_af15ab4b04238a4bbc1fff287b666569.jpg" />
   </programme>
-  <programme start="20261219005000 +0100" stop="20261219013000 +0100" channel="TVE.Internacional.es">
+  <programme start="20261219005000 +0100" stop="20261219012500 +0100" channel="TVE.Internacional.es">
     <title lang="es">Sukha</title>
     <desc lang="es">Sukha</desc>
     <url>https://www.rtve.es/pr/1029443</url>
     <icon src="https://img.rtve.es/p/1029443?w=100" />
-  </programme>
-  <programme start="20261219005500 +0100" stop="20261219022000 +0100" channel="La.2.es">
-    <title lang="es">Documental Mi Hermano Ali</title>
-    <desc lang="es">La historia de una increíble historia de amistad a lo largo de doce años persiguiendo un sueño.</desc>
-    <url>https://www.rtve.es/v/16717943</url>
-    <icon src="https://img.rtve.es/v/16717943?w=400" />
   </programme>
   <programme start="20261219010000 +0100" stop="20261219013000 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
     <desc lang="es">INFORMACIÓN CONTINUA 24 HORAS 366 DIAS AL AÑO</desc>
     <url>https://www.rtve.es/pr/46052</url>
     <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
+  </programme>
+  <programme start="20261219010000 +0100" stop="20261219022500 +0100" channel="La.2.es">
+    <title lang="es">Documental Mi Hermano Ali</title>
+    <desc lang="es">La historia de una increíble historia de amistad a lo largo de doce años persiguiendo un sueño.</desc>
+    <url>https://www.rtve.es/v/16717943</url>
+    <icon src="https://img.rtve.es/v/16717943?w=400" />
+  </programme>
+  <programme start="20261219010000 +0100" stop="20261219021500 +0100" channel="Teledeporte.es">
+    <title lang="es">Balonmano Cto Europa Femenino 1a Semifinal</title>
+    <desc lang="es">BALONMANO CTO EUROPA FEMENINO 2026</desc>
+    <url>https://www.rtve.es/pr/121710</url>
+    <icon src="https://img.rtve.es/p/121710/imgportada?w=400" />
   </programme>
   <programme start="20261219011000 +0100" stop="20261219021000 +0100" channel="La.1.es">
     <title lang="es">Viaje Al Centro De La Tele</title>
@@ -6108,6 +5705,11 @@
     <title lang="es">Bat Pat : ¡Ho! ¡Ho! ¡Ho! Atroz Navidad - parte 2</title>
     <desc lang="es">Bat Pat y los niños se ponen en marcha para encontrar a los renos, pero descubren que los renos no han sido robados. Simplemente, huyeron asustados cuando vieron a Kaya, un dragón mágico.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808951_eb368cb8da8abbfb713f586e0e4db923.jpg" />
+  </programme>
+  <programme start="20261219012500 +0100" stop="20261219013000 +0100" channel="TVE.Internacional.es">
+    <title lang="es">Esto Es Espana Garde</title>
+    <url>https://www.rtve.es/v/17054243</url>
+    <icon src="https://img.rtve.es/v/17054243?w=100" />
   </programme>
   <programme start="20261219012600 +0100" stop="20261219013800 +0100" channel="Clan.Internacional.es">
     <title lang="es">Bat Pat : Garras y efectos</title>
@@ -6170,21 +5772,27 @@
     <desc lang="es">Compás no puede dejar de moverse y de buscar distintas cosas que hacer para mantenerse activa sin parar. Ritmo y Turu la miran extrañados, hasta que descubren que tiene pulgas y por eso es incapaz de estar tranquila.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808361_5b229602c641d21f3d1966504e375382.jpg" />
   </programme>
+  <programme start="20261219021500 +0100" stop="20261219033000 +0100" channel="Teledeporte.es">
+    <title lang="es">Balonmano Cto Europa Femenino 2a Semifinal</title>
+    <desc lang="es">BALONMANO CTO EUROPA FEMENINO 2026</desc>
+    <url>https://www.rtve.es/pr/121710</url>
+    <icon src="https://img.rtve.es/p/121710/imgportada?w=400" />
+  </programme>
   <programme start="20261219021800 +0100" stop="20261219022400 +0100" channel="Clan.Internacional.es">
     <title lang="es">Turu y los Turulecos : Turu a Capela</title>
     <desc lang="es">Los Turulecos cierran el establo para evitar la plaga de termitas que, según la radio, se acerca, sin darse cuenta de que una de ellas se ha colado dentro. La termita se come hasta los instrumentos musicales.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808361_5b229602c641d21f3d1966504e375382.jpg" />
   </programme>
-  <programme start="20261219022000 +0100" stop="20261219031500 +0100" channel="La.2.es">
-    <title lang="es">Las Noches Del Monumental</title>
-    <desc lang="es">Conciertos y actuaciones grabados en las noches del Teatro Monumental</desc>
-    <url>https://www.rtve.es/pr/128870</url>
-    <icon src="https://img.rtve.es/p/128870/imgportada?w=400" />
-  </programme>
   <programme start="20261219022400 +0100" stop="20261219023200 +0100" channel="Clan.Internacional.es">
     <title lang="es">La granja feliz : ¡El brócoli gigante!</title>
     <desc lang="es">Ganar el concurso de hortalizas gigantes siempre ha sido el gran sueño de Todd, y cuando encuentra un brócoli gigante en el huerto, se ve ganando el primer premio.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/54/28544670_6ae5d997444b3edd42b1522b16644435.jpg" />
+  </programme>
+  <programme start="20261219022500 +0100" stop="20261219032000 +0100" channel="La.2.es">
+    <title lang="es">Las Noches Del Monumental</title>
+    <desc lang="es">Conciertos y actuaciones grabados en las noches del Teatro Monumental</desc>
+    <url>https://www.rtve.es/pr/128870</url>
+    <icon src="https://img.rtve.es/p/128870/imgportada?w=400" />
   </programme>
   <programme start="20261219023000 +0100" stop="20261219030000 +0100" channel="Canal.24.h.es">
     <title lang="es">Td Internacional 24 Horas</title>
@@ -6242,14 +5850,14 @@
     <desc lang="es">En un bosque mágico cerca de un pueblo llamado Zanahoria, un creativo y reflexivo zorro crea inventos originales que están relacionados con distintos ámbitos de la vida diaria.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/59/12591073_7B36BEF5E8587124.jpg" />
   </programme>
-  <programme start="20261219031500 +0100" stop="20261219033500 +0100" channel="La.2.es">
-    <title lang="es">Making Of Desposados</title>
-    <desc lang="es">Making of del rodaje del largometraje "DESPOSADOS", dirigido por Vicente Villanueva.</desc>
-  </programme>
   <programme start="20261219031900 +0100" stop="20261219033100 +0100" channel="Clan.Internacional.es">
     <title lang="es">Rocky Kwaterner</title>
     <desc lang="es">En el corazón de la Antártida, una expedición descubre a un joven Cromañón atrapado en el hielo. Repatriado a la Academia de Ciencias, el hibernado es extraído del hielo y milagrosamente vuelve a la vida. Es bautizado como Rocky Kwaterner.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/19/73/19731279_2CDA5C2588F6FA62.jpg" />
+  </programme>
+  <programme start="20261219032000 +0100" stop="20261219033500 +0100" channel="La.2.es">
+    <title lang="es">Making Of Desposados</title>
+    <desc lang="es">Making of del rodaje del largometraje "DESPOSADOS", dirigido por Vicente Villanueva.</desc>
   </programme>
   <programme start="20261219033000 +0100" stop="20261219040000 +0100" channel="Canal.24.h.es">
     <title lang="es">Td Internacional 24 Horas</title>
@@ -6257,12 +5865,16 @@
     <url>https://www.rtve.es/pr/1726</url>
     <icon src="https://img.rtve.es/p/1726/imgportada?w=400" />
   </programme>
+  <programme start="20261219033000 +0100" stop="20261219042000 +0100" channel="Teledeporte.es">
+    <title lang="es">Baile Deportivo Final Grand Slam-Shanghai Standard</title>
+    <desc lang="es">Baile Deportivo Acont.</desc>
+  </programme>
   <programme start="20261219033100 +0100" stop="20261219034400 +0100" channel="Clan.Internacional.es">
     <title lang="es">Rocky Kwaterner</title>
     <desc lang="es">En el corazón de la Antártida, una expedición descubre a un joven Cromañón atrapado en el hielo. Repatriado a la Academia de Ciencias, el hibernado es extraído del hielo y milagrosamente vuelve a la vida. Es bautizado como Rocky Kwaterner.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/19/73/19731279_2CDA5C2588F6FA62.jpg" />
   </programme>
-  <programme start="20261219033500 +0100" stop="20261219051500 +0100" channel="La.2.es">
+  <programme start="20261219033500 +0100" stop="20261219052000 +0100" channel="La.2.es">
     <title lang="es">Cine Sobre Todo De Noche</title>
     <desc lang="es">Historia del encuentro de dos mujeres de cincuenta años. Cuando Vera era joven, no pudo hacerse cargo de su hijo y tuvo que darlo en adopción.</desc>
   </programme>
@@ -6272,7 +5884,7 @@
     <url>https://www.rtve.es/v/16813930</url>
     <icon src="https://img.rtve.es/v/16813930?w=100" />
   </programme>
-  <programme start="20261219033500 +0100" stop="20261219043000 +0100" channel="TVE.Internacional.es">
+  <programme start="20261219033500 +0100" stop="20261219043500 +0100" channel="TVE.Internacional.es">
     <title lang="es">Lo Hacemos Publico</title>
     <desc lang="es">Los Archivos Secretos del Nodo guardan tesoros inéditos. Este capítulo resume las películas ocultas más interesantes del noticiario franquista.</desc>
     <url>https://www.rtve.es/v/16750497</url>
@@ -6316,6 +5928,10 @@
     <url>https://www.rtve.es/v/5091998</url>
     <icon src="https://img.rtve.es/v/5091998?w=100" />
   </programme>
+  <programme start="20261219042000 +0100" stop="20261219051500 +0100" channel="Teledeporte.es">
+    <title lang="es">Baile Deportivo Final Grand Slam - Shanghai Latino</title>
+    <desc lang="es">Baile Deportivo Acont.</desc>
+  </programme>
   <programme start="20261219042400 +0100" stop="20261219043500 +0100" channel="Clan.Internacional.es">
     <title lang="es">Pumpkin Reports : Halloween Kemii</title>
     <desc lang="es">Teresa llama a varios guerreros Kemoon para que causen terror durante la noche de Halloween, pero Pixel desbarata accidentalmente sus planes.</desc>
@@ -6327,16 +5943,16 @@
     <url>https://www.rtve.es/pr/1726</url>
     <icon src="https://img.rtve.es/p/1726/imgportada?w=400" />
   </programme>
-  <programme start="20261219043000 +0100" stop="20261219051000 +0100" channel="TVE.Internacional.es">
-    <title lang="es">En Portada   (Último Capítulo)</title>
-    <desc lang="es">El uso imparable de la Inteligencia Artificial exige una nube cada vez mayor, es decir, más centros de datos de gran tamaño.</desc>
-    <url>https://www.rtve.es/v/17349390</url>
-    <icon src="https://img.rtve.es/v/17349390?w=100" />
-  </programme>
   <programme start="20261219043500 +0100" stop="20261219044700 +0100" channel="Clan.Internacional.es">
     <title lang="es">Pumpkin Reports : Olvídate de ti</title>
     <desc lang="es">Teresa prepara un ejército de abejas Kemii para atacar a los humanos, pero recibe una descarga eléctrica y olvida quién es, por lo que las abejas no tienen quien las dirija y cargan contra humanos y extraterrestres sin saber diferenciar.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808936_94c25f81579f920d67c3e2867381bc76.jpg" />
+  </programme>
+  <programme start="20261219043500 +0100" stop="20261219051500 +0100" channel="TVE.Internacional.es">
+    <title lang="es">En Portada   (Último Capítulo)</title>
+    <desc lang="es">El uso imparable de la Inteligencia Artificial exige una nube cada vez mayor, es decir, más centros de datos de gran tamaño.</desc>
+    <url>https://www.rtve.es/v/17349390</url>
+    <icon src="https://img.rtve.es/v/17349390?w=100" />
   </programme>
   <programme start="20261219044700 +0100" stop="20261219050200 +0100" channel="Clan.Internacional.es">
     <title lang="es">Monstruos y Piratas</title>
@@ -6359,28 +5975,28 @@
     <desc lang="es">Tutu se enfrenta a un reto muy dulce con su golosina sorpresa.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/58/12589180_6155A1B8535727FD.jpg" />
   </programme>
-  <programme start="20261219051000 +0100" stop="20261219071000 +0100" channel="TVE.Internacional.es">
-    <title lang="es">El Perro Andaluz By Manu Sanchez</title>
-    <desc lang="es">Manu Sánchez se pone al frente de El perro andaluz, un gran formato donde se mezclan humor, conversación, música y actualidad.</desc>
-    <url>https://www.rtve.es/pr/1030536</url>
-    <icon src="https://img.rtve.es/p/1030536?w=100" />
-  </programme>
-  <programme start="20261219051500 +0100" stop="20261219060000 +0100" channel="La.2.es">
-    <title lang="es">Documental Lobos Blancos. Fantasmas Del Artico</title>
-    <desc lang="es">En el extremo norte de Canadá se encuentra un desierto remoto y árido: la isla de Ellesmere. Seguimos a una familia de lobos que lucha por sobrevivir.</desc>
-    <url>https://www.rtve.es/v/6043465</url>
-    <icon src="https://img.rtve.es/v/6043465?w=400" />
-  </programme>
   <programme start="20261219051500 +0100" stop="20261219061500 +0100" channel="Star.es">
     <title lang="es">Salón De Té La Moderna</title>
     <desc lang="es">La vida del Madrid de los años 30 a través de las historias de las empleadas yclientes de un salón de té llamado "La moderna".</desc>
     <url>https://www.rtve.es/v/16270023</url>
     <icon src="https://img.rtve.es/v/16270023?w=100" />
   </programme>
+  <programme start="20261219051500 +0100" stop="20261219071000 +0100" channel="TVE.Internacional.es">
+    <title lang="es">El Perro Andaluz By Manu Sanchez</title>
+    <desc lang="es">Manu Sánchez se pone al frente de El perro andaluz, un gran formato donde se mezclan humor, conversación, música y actualidad.</desc>
+    <url>https://www.rtve.es/pr/1030536</url>
+    <icon src="https://img.rtve.es/p/1030536?w=100" />
+  </programme>
   <programme start="20261219051700 +0100" stop="20261219052400 +0100" channel="Clan.Internacional.es">
     <title lang="es">Momonsters : Arco iris</title>
     <desc lang="es">Brian, un niño irlandés de 7 años, revela su cosa favorita: el arcoíris. Los Momonstros usan libros, flores, frutas y pinturas para hacer un arcoíris.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808389_b55faeaed1b2c9d1e319764718679a59.jpg" />
+  </programme>
+  <programme start="20261219052000 +0100" stop="20261219060000 +0100" channel="La.2.es">
+    <title lang="es">Documental Lobos Blancos. Fantasmas Del Artico</title>
+    <desc lang="es">En el extremo norte de Canadá se encuentra un desierto remoto y árido: la isla de Ellesmere. Seguimos a una familia de lobos que lucha por sobrevivir.</desc>
+    <url>https://www.rtve.es/v/6043465</url>
+    <icon src="https://img.rtve.es/v/6043465?w=400" />
   </programme>
   <programme start="20261219052400 +0100" stop="20261219053200 +0100" channel="Clan.Internacional.es">
     <title lang="es">Momonsters : Misterios</title>
@@ -6599,11 +6215,26 @@
     <url>https://www.rtve.es/v/4298639</url>
     <icon src="https://img.rtve.es/v/4298639?w=100" />
   </programme>
+  <programme start="20261219093500 +0100" stop="20261219094200 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Kambu : Las gafas extraterrestres</title>
+    <desc lang="es">En la Isla Misteriosa, no solo Dumb recibe regalos raros. Parece que Rober y Robbie se han portado bien últimamente y Kambu les lleva unas gafas muy especiales.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/54/28544312_d74decc900a27f5135e8f7171867f9f7.jpg" />
+  </programme>
   <programme start="20261219093500 +0100" stop="20261219095000 +0100" channel="La.2.es">
     <title lang="es">Objetivo Igualdad</title>
     <desc lang="es">OBJ.</desc>
     <url>https://www.rtve.es/pr/134450</url>
     <icon src="https://img.rtve.es/p/134450/imgportada?w=400" />
+  </programme>
+  <programme start="20261219094200 +0100" stop="20261219095000 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Kambu : Artista por un día</title>
+    <desc lang="es">Beepi recibe unas tijeras de podar nuevas para poder seguir creando obras de arte, y Kambu encuentra las antiguas. ¿Qué hará con ellas?</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/54/28544312_d74decc900a27f5135e8f7171867f9f7.jpg" />
+  </programme>
+  <programme start="20261219095000 +0100" stop="20261219100100 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Gormiti : El amanecer de los Meka</title>
+    <desc lang="es">Gracias a los Artefactos Meka, los Darkan han conseguido el poder de la energía Omega. Es la hora de llamar a los Ultra Gormiti.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808750_e980fecc3c4bd09506377a659f32e5a6.jpg" />
   </programme>
   <programme start="20261219095000 +0100" stop="20261219102000 +0100" channel="La.2.es">
     <title lang="es">En Lengua De Signos</title>
@@ -6623,11 +6254,26 @@
     <url>https://www.rtve.es/pr/58990</url>
     <icon src="https://img.rtve.es/p/58990/imgportada?w=400" />
   </programme>
+  <programme start="20261219100100 +0100" stop="20261219101400 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Gormiti : La primera guía</title>
+    <desc lang="es">Trek necesita activar una guía para llamar al Caballero Meka de la Roca, pero la guía puede convertir el suelo en arenas movedizas.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808579_a08daadabaaf8d94f75fb66ee2acf254.jpg" />
+  </programme>
+  <programme start="20261219101400 +0100" stop="20261219102500 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Mis vecinos reales : Cita real</title>
+    <desc lang="es">Stella va a estudiar con Mika y quiere causarle buena impresión. Pero cuando sus padres le piden que haga de niñera a la misma hora, sus planes se ven arruinados.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808632_da48b1dc36ce8de44c20f7b25e2b01c4.jpg" />
+  </programme>
   <programme start="20261219102000 +0100" stop="20261219110500 +0100" channel="La.2.es">
     <title lang="es">Agrosfera</title>
     <desc lang="es">Programa informativo sobre actualidad del campo, la ganadería y el mar.</desc>
     <url>https://www.rtve.es/pr/1535</url>
     <icon src="https://img.rtve.es/p/1535/imgportada?w=400" />
+  </programme>
+  <programme start="20261219102500 +0100" stop="20261219103600 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Mis vecinos reales : Pompa y circunstancia</title>
+    <desc lang="es">Stella invita a casa a sus amigas por primera vez, y sus esfuerzos por hacer que todo parezca normal no hacen, sino exacerbar el asunto.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808425_3055a7ed0a947023ff207f86a002c1cd.jpg" />
   </programme>
   <programme start="20261219103000 +0100" stop="20261219110000 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
@@ -6647,6 +6293,21 @@
     <url>https://www.rtve.es/v/17117316</url>
     <icon src="https://img.rtve.es/v/17117316?w=100" />
   </programme>
+  <programme start="20261219103600 +0100" stop="20261219105200 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Monstruos y Piratas</title>
+    <desc lang="es">Tesoros escondidos, islas misteriosas, mapas indescifrables y criaturas cómicas.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/20/06/20062385_445EF0715C786496.jpg" />
+  </programme>
+  <programme start="20261219105200 +0100" stop="20261219105900 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Cleo : El círculo y los sentidos</title>
+    <desc lang="es">Raúl les enseña a Irma y a Martina cómo hacer círculos con un compás.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/58/12585958_1A14CC9490F6103D.jpg" />
+  </programme>
+  <programme start="20261219105900 +0100" stop="20261219110700 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Cleo : Del infinito a lo invisible</title>
+    <desc lang="es">En esta ocasión, Cleo ha conocido un montón de instrumentos ópticos, como el microscopio.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/58/12585958_1A14CC9490F6103D.jpg" />
+  </programme>
   <programme start="20261219110000 +0100" stop="20261219113000 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
     <desc lang="es">INFORMACIÓN CONTINUA 24 HORAS 366 DIAS AL AÑO</desc>
@@ -6665,6 +6326,21 @@
     <url>https://www.rtve.es/v/6719529</url>
     <icon src="https://img.rtve.es/v/6719529?w=400" />
   </programme>
+  <programme start="20261219110700 +0100" stop="20261219111600 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Tutu : Selfie</title>
+    <desc lang="es">Tutu tiene un problema, un reto y una tarea al aprender qué es una selfi.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808824_c38efce58592bcebfa402876d3837dfe.jpg" />
+  </programme>
+  <programme start="20261219111600 +0100" stop="20261219112300 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Momonsters : Hacer fotos</title>
+    <desc lang="es">Annipe, una niña egipcia de nueve años, revela lo que más le gusta: tomar fotografías. Los Momonstros organizan un concurso para aprender a tomar fotografías.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808652_e21e433194ecf940a7fa09152abd58ae.jpg" />
+  </programme>
+  <programme start="20261219112300 +0100" stop="20261219113100 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Momonsters : Duelo de risas</title>
+    <desc lang="es">Yani, un niño holandés de 9 años, revela lo que más le gusta: tener desafíos de risa. Los Momonstros organizan su propio desafío de risa: bailan y hacen muecas y sonidos divertidos.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808483_0c2e7940c3d37aae06c8242a7f64e27d.jpg" />
+  </programme>
   <programme start="20261219112500 +0100" stop="20261219122500 +0100" channel="Star.es">
     <title lang="es">Viaje Al Centro De La Tele</title>
     <desc lang="es">Un glamuroso viaje por los mejores momentos de nuestros famosos a lo largo de los diecisiete años de emisión del programa Corazón, corazón.</desc>
@@ -6677,11 +6353,31 @@
     <url>https://www.rtve.es/pr/46052</url>
     <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
   </programme>
+  <programme start="20261219113100 +0100" stop="20261219113800 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Croco doc</title>
+    <desc lang="es">Serie que enseña a conocer las enfermedades y a vivir con tranquilidad la experiencia de ir al doctor. En Zoolandia, un pueblo habitado por animales, cuando los vecinos se enferman, acuden a consulta con un simpático doctor cocodrilo.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/74/28741779_5e33a9231aea746f0296b1a462b4bac8.jpg" />
+  </programme>
+  <programme start="20261219113800 +0100" stop="20261219114600 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Croco doc</title>
+    <desc lang="es">Serie que enseña a conocer las enfermedades y a vivir con tranquilidad la experiencia de ir al doctor. En Zoolandia, un pueblo habitado por animales, cuando los vecinos se enferman, acuden a consulta con un simpático doctor cocodrilo.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/74/28741779_5e33a9231aea746f0296b1a462b4bac8.jpg" />
+  </programme>
+  <programme start="20261219114600 +0100" stop="20261219120000 +0100" channel="Clan.Internacional.es">
+    <title lang="es">El mundo de Pau</title>
+    <desc lang="es">"El Mundo de Pau" cuenta la historia de un niño de 9 años con Síndrome de Down. Para Pau, un niño de 9 años con síndrome de Down, tener un cromosoma de más le hace ver el mundo con otros ojos; una mirada pura, limpia y cristalina.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/20/34/20340144_14B672CEC3753D39.jpg" />
+  </programme>
   <programme start="20261219120000 +0100" stop="20261219123000 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
     <desc lang="es">INFORMACIÓN CONTINUA 24 HORAS 366 DIAS AL AÑO</desc>
     <url>https://www.rtve.es/pr/46052</url>
     <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
+  </programme>
+  <programme start="20261219120000 +0100" stop="20261219122800 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Big Band Clan</title>
+    <desc lang="es">Las aventuras de cuatro niños en la hora extra matinal que comparten antes de entrar a clase con un loco maestro que les quiere mostrar las maravillas de la ciencia.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/22/37/22370975_6bc9223f01035c6109b06f2b28421195.jpg" />
   </programme>
   <programme start="20261219120000 +0100" stop="20261219130500 +0100" channel="La.1.es">
     <title lang="es">Viaje Al Centro De La Tele</title>
@@ -6707,6 +6403,11 @@
     <url>https://www.rtve.es/v/17023236</url>
     <icon src="https://img.rtve.es/v/17023236?w=100" />
   </programme>
+  <programme start="20261219122800 +0100" stop="20261219123500 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Los Wawies : ¡Divertirse ya!</title>
+    <desc lang="es">Hay nieve en Wawaland, y todos están emocionados, especialmente Aca, quien adora hacer esculturas de nieve. Sha le avisa que es hora de bañarse, pero Aca prefiere seguir jugando.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/91/23913047_7016a1b99c028e7aa1a164797e56fbb6.jpg" />
+  </programme>
   <programme start="20261219123000 +0100" stop="20261219130000 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
     <desc lang="es">INFORMACIÓN CONTINUA 24 HORAS 366 DIAS AL AÑO</desc>
@@ -6718,6 +6419,16 @@
     <desc lang="es">tres viajeros comparten sus aventuras con nosotros en diferentes países del mundo</desc>
     <url>https://www.rtve.es/v/5832090</url>
     <icon src="https://img.rtve.es/v/5832090?w=100" />
+  </programme>
+  <programme start="20261219123500 +0100" stop="20261219124200 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Los Wawies : Quiero estar a mi aire</title>
+    <desc lang="es">Los Wawies crean su propio grupo de música y le piden a Bow que les enseñe a tocar, pero él quiere estar solo.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/91/23913047_7016a1b99c028e7aa1a164797e56fbb6.jpg" />
+  </programme>
+  <programme start="20261219124200 +0100" stop="20261219131300 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Aprendemos en Clan</title>
+    <desc lang="es">Programa dirigido a los niños, para que sigan aprendiendo desde casa y puedan afrontar los nuevos retos educativos.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/73/28736078_af15ab4b04238a4bbc1fff287b666569.jpg" />
   </programme>
   <programme start="20261219125000 +0100" stop="20261219132500 +0100" channel="La.2.es">
     <title lang="es">Pagina Dos</title>
@@ -6743,6 +6454,16 @@
     <url>https://www.rtve.es/v/17107583</url>
     <icon src="https://img.rtve.es/v/17107583?w=100" />
   </programme>
+  <programme start="20261219131300 +0100" stop="20261219132500 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Bat Pat : Los vampiros solo quieren divertirse</title>
+    <desc lang="es">Cuando la nueva diadema rosa de Rebecca que le regaló su madre desaparece, Bat Pat y los niños piensan que la perdió a propósito para no usarla. Para sorpresa de todos, resulta que la cogió una joven vampira a la que le gustan las prendas rosas.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808643_24649619eaa998b4f1c851fe74faff15.jpg" />
+  </programme>
+  <programme start="20261219132500 +0100" stop="20261219133700 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Bat Pat : Perdida en la oscuridad</title>
+    <desc lang="es">Durante una excursión con la escuela, Rex cuenta la aterradora historia del "Hombre Ceniza", una misteriosa criatura que vive en el bosque. Rebecca está decidida a averiguar si la historia es cierta y trata de invocar al Hombre Ceniza.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808785_0ee87d8d8fd1e36f0afa7a19b7d92922.jpg" />
+  </programme>
   <programme start="20261219132500 +0100" stop="20261219141500 +0100" channel="La.2.es">
     <title lang="es">Tendido Cero</title>
     <desc lang="es">Programa de actualidad taurina y todos los aspectos relacionados con el mundo del toro.</desc>
@@ -6755,11 +6476,21 @@
     <url>https://www.rtve.es/pr/46052</url>
     <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
   </programme>
+  <programme start="20261219133700 +0100" stop="20261219135000 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Bat Pat : Rap monstruoso/elegante</title>
+    <desc lang="es">Bat Pat y Leo forman un grupo de rap y se visten con un traje de hip-hop "elegante". Con Leo como DJ y Bat Pat rapeando, su primera actuación es interrumpida por una criatura de boca enorme.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808519_ea174d9d18a873853e793bdb16f1b47a.jpg" />
+  </programme>
   <programme start="20261219134000 +0100" stop="20261219145500 +0100" channel="TVE.Internacional.es">
     <title lang="es">Tenderete</title>
     <desc lang="es">Celebra la Navidad con Tenderete.</desc>
     <url>https://www.rtve.es/pr/31971</url>
     <icon src="https://img.rtve.es/p/31971?w=100" />
+  </programme>
+  <programme start="20261219135000 +0100" stop="20261219140100 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Polinópolis</title>
+    <desc lang="es">En Polinópolis, un grupo increíblemente diverso de amigos se enfrenta a sus primeras experiencias en la vida... ¡Y de las maneras más extrañas e inesperadas!</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/96/12962965_35B333F1FB8FE76F.jpg" />
   </programme>
   <programme start="20261219140000 +0100" stop="20261219142500 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
@@ -6767,11 +6498,21 @@
     <url>https://www.rtve.es/pr/46052</url>
     <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
   </programme>
+  <programme start="20261219140100 +0100" stop="20261219141300 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Polinópolis</title>
+    <desc lang="es">En Polinópolis, un grupo increíblemente diverso de amigos se enfrenta a sus primeras experiencias en la vida... ¡Y de las maneras más extrañas e inesperadas!</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/96/12962965_35B333F1FB8FE76F.jpg" />
+  </programme>
   <programme start="20261219140500 +0100" stop="20261219150000 +0100" channel="Star.es">
     <title lang="es">Orbita Laika</title>
     <desc lang="es">En este programa hablamos del efecto que la música tienen en nuestro cerebro y, por tanto, en nuestra química.</desc>
     <url>https://www.rtve.es/v/5091998</url>
     <icon src="https://img.rtve.es/v/5091998?w=100" />
+  </programme>
+  <programme start="20261219141300 +0100" stop="20261219141800 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Turu y los Turulecos : Turu y la samba</title>
+    <desc lang="es">Compás piensa que entrenando puede llegar a ser la baterista más poderosa del mundo. Le pide a sus amigos que la ayuden y termina convertida en una bola de músculos. Todo lo que toca lo destruye, incluida su batería.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808361_5b229602c641d21f3d1966504e375382.jpg" />
   </programme>
   <programme start="20261219141500 +0100" stop="20261219144500 +0100" channel="La.2.es">
     <title lang="es">Jara Y Sedal</title>
@@ -6779,17 +6520,42 @@
     <url>https://www.rtve.es/pr/20211</url>
     <icon src="https://img.rtve.es/p/20211/imgportada?w=400" />
   </programme>
+  <programme start="20261219141800 +0100" stop="20261219142500 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Turu y los Turulecos : Turu y el reggaeton</title>
+    <desc lang="es">Turu piensa que ya es grande porque fue su cumpleaños y comienza a comportarse diferente, tratando a sus amigos como "niños". Cuando Ritmo y Compás la empiezan a tratar como "la adulta que es", se da cuenta de que crecer no significa no divertirse.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808361_5b229602c641d21f3d1966504e375382.jpg" />
+  </programme>
   <programme start="20261219142500 +0100" stop="20261219145500 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
     <desc lang="es">INFORMACIÓN CONTINUA 24 HORAS 366 DIAS AL AÑO</desc>
     <url>https://www.rtve.es/pr/46052</url>
     <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
   </programme>
+  <programme start="20261219142500 +0100" stop="20261219143200 +0100" channel="Clan.Internacional.es">
+    <title lang="es">La granja feliz : ¡Los huevos de cocodrilo!</title>
+    <desc lang="es">El mercado entra en pánico cuando aparece un cocodrilo que deja todos los puestos patas arriba. Todos los clientes huyen despavoridos, pero Summer se da cuenta de que el animal anda buscando algo: sus huevos han desaparecido.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/54/28544670_6ae5d997444b3edd42b1522b16644435.jpg" />
+  </programme>
+  <programme start="20261219143200 +0100" stop="20261219144200 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Los lunnis de leyenda : El motín de Esquilache</title>
+    <desc lang="es">En el siglo 18, Madrid era una ciudad oscura y peligrosa, Carlos III nombró a Esquilache como ministro de la Corte. Quiso cambiar la forma de vestir de los madrileños, pero estos no lo aceptaron.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808756_251f0e951bee79dd0d91ef8dfd212b4a.jpg" />
+  </programme>
+  <programme start="20261219144200 +0100" stop="20261219145400 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Los lunnis de leyenda : Los hombres de musgo</title>
+    <desc lang="es">Un gran ejército conquista la ciudad de Béjar, y un grupo de ciudadanos huye y busca refugio en el bosque.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808969_8a202e3610eeaf628badc76d81588dca.jpg" />
+  </programme>
   <programme start="20261219144500 +0100" stop="20261219153500 +0100" channel="La.2.es">
     <title lang="es">Saber Y Ganar Fin De Semana</title>
     <desc lang="es">PROGRAMA CONCURSO PRESENTADO POR JORDI HURTADO</desc>
     <url>https://www.rtve.es/v/16948382</url>
     <icon src="https://img.rtve.es/v/16948382?w=400" />
+  </programme>
+  <programme start="20261219145400 +0100" stop="20261219150200 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Suckers</title>
+    <desc lang="es">Esta serie animada cuenta la historia de Travis, un muñeco travieso que vive en el cristal trasero de un automóvil, Travis vive divertidas aventuras mientras viaja por diferentes escenarios en compañía de otros "Suckers".</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/22/29/22291981_981569bf7ebfb3569a40c004dc5d1417.jpg" />
   </programme>
   <programme start="20261219145500 +0100" stop="20261219154100 +0100" channel="Canal.24.h.es">
     <title lang="es">Telediario 1</title>
@@ -6815,17 +6581,42 @@
     <url>https://www.rtve.es/v/6899387</url>
     <icon src="https://img.rtve.es/v/6899387?w=100" />
   </programme>
+  <programme start="20261219150200 +0100" stop="20261219151000 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Suckers</title>
+    <desc lang="es">Esta serie animada cuenta la historia de Travis, un muñeco travieso que vive en el cristal trasero de un automóvil, Travis vive divertidas aventuras mientras viaja por diferentes escenarios en compañía de otros "Suckers".</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/22/29/22291981_981569bf7ebfb3569a40c004dc5d1417.jpg" />
+  </programme>
+  <programme start="20261219151000 +0100" stop="20261219152200 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Rocky Kwaterner</title>
+    <desc lang="es">En el corazón de la Antártida, una expedición descubre a un joven Cromañón atrapado en el hielo. Repatriado a la Academia de Ciencias, el hibernado es extraído del hielo y milagrosamente vuelve a la vida. Es bautizado como Rocky Kwaterner.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/19/73/19731279_2CDA5C2588F6FA62.jpg" />
+  </programme>
+  <programme start="20261219152200 +0100" stop="20261219153600 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Rocky Kwaterner</title>
+    <desc lang="es">En el corazón de la Antártida, una expedición descubre a un joven Cromañón atrapado en el hielo. Repatriado a la Academia de Ciencias, el hibernado es extraído del hielo y milagrosamente vuelve a la vida. Es bautizado como Rocky Kwaterner.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/19/73/19731279_2CDA5C2588F6FA62.jpg" />
+  </programme>
   <programme start="20261219153500 +0100" stop="20261219163000 +0100" channel="La.2.es">
     <title lang="es">Saber Y Ganar Fin De Semana</title>
     <desc lang="es">PROGRAMA CONCURSO PRESENTADO POR JORDI HURTADO</desc>
     <url>https://www.rtve.es/pr/1710</url>
     <icon src="https://img.rtve.es/p/1710/imgportada?w=400" />
   </programme>
+  <programme start="20261219153600 +0100" stop="20261219154300 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Kambu : Las gafas extraterrestres</title>
+    <desc lang="es">En la Isla Misteriosa, no solo Dumb recibe regalos raros. Parece que Rober y Robbie se han portado bien últimamente y Kambu les lleva unas gafas muy especiales.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/54/28544312_d74decc900a27f5135e8f7171867f9f7.jpg" />
+  </programme>
   <programme start="20261219154100 +0100" stop="20261219154900 +0100" channel="Canal.24.h.es">
     <title lang="es">Teledeporte 1</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
     <url>https://www.rtve.es/pr/1030539</url>
     <icon src="https://img.rtve.es/p/1030539/imgportada?w=400" />
+  </programme>
+  <programme start="20261219154300 +0100" stop="20261219155000 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Kambu : Artista por un día</title>
+    <desc lang="es">Beepi recibe unas tijeras de podar nuevas para poder seguir creando obras de arte, y Kambu encuentra las antiguas. ¿Qué hará con ellas?</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/54/28544312_d74decc900a27f5135e8f7171867f9f7.jpg" />
   </programme>
   <programme start="20261219154500 +0100" stop="20261219155000 +0100" channel="La.1.es">
     <title lang="es">Teledeporte 1</title>
@@ -6844,6 +6635,11 @@
     <desc lang="es">Página Dos es un magazine divulgativo sobre el mundo de los libros. Dirigido y presentado por Óscar López.</desc>
     <url>https://www.rtve.es/pr/1685</url>
     <icon src="https://img.rtve.es/p/1685/imgportada?w=400" />
+  </programme>
+  <programme start="20261219155000 +0100" stop="20261219160200 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Gormiti : El amanecer de los Meka</title>
+    <desc lang="es">Gracias a los Artefactos Meka, los Darkan han conseguido el poder de la energía Omega. Es la hora de llamar a los Ultra Gormiti.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808750_e980fecc3c4bd09506377a659f32e5a6.jpg" />
   </programme>
   <programme start="20261219155000 +0100" stop="20261219155500 +0100" channel="La.1.es">
     <title lang="es">La Suerte En Tus Manos</title>
@@ -6867,6 +6663,16 @@
     <url>https://www.rtve.es/v/16259083</url>
     <icon src="https://img.rtve.es/v/16259083?w=100" />
   </programme>
+  <programme start="20261219160200 +0100" stop="20261219161400 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Gormiti : La primera guía</title>
+    <desc lang="es">Trek necesita activar una guía para llamar al Caballero Meka de la Roca, pero la guía puede convertir el suelo en arenas movedizas.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808579_a08daadabaaf8d94f75fb66ee2acf254.jpg" />
+  </programme>
+  <programme start="20261219161400 +0100" stop="20261219162500 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Mis vecinos reales : Cita real</title>
+    <desc lang="es">Stella va a estudiar con Mika y quiere causarle buena impresión. Pero cuando sus padres le piden que haga de niñera a la misma hora, sus planes se ven arruinados.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808632_da48b1dc36ce8de44c20f7b25e2b01c4.jpg" />
+  </programme>
   <programme start="20261219161900 +0100" stop="20261219164900 +0100" channel="Canal.24.h.es">
     <title lang="es">Objetivo Planeta</title>
     <desc lang="es">PROGRAMA DEDICADO INVESTIGACIÓN CLIMATOLÓGICA Y MÉDICA</desc>
@@ -6879,9 +6685,19 @@
     <url>https://www.rtve.es/v/17346867</url>
     <icon src="https://img.rtve.es/v/17346867?w=100" />
   </programme>
+  <programme start="20261219162500 +0100" stop="20261219163800 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Mis vecinos reales : Pompa y circunstancia</title>
+    <desc lang="es">Stella invita a casa a sus amigas por primera vez, y sus esfuerzos por hacer que todo parezca normal no hacen, sino exacerbar el asunto.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808425_3055a7ed0a947023ff207f86a002c1cd.jpg" />
+  </programme>
   <programme start="20261219163000 +0100" stop="20261219172000 +0100" channel="La.2.es">
     <title lang="es">Grandes Documentales Bandidos Enmascarados</title>
     <desc lang="es">Los bandidos enmascarados son animales inteligentes, sociales y muy adaptables.</desc>
+  </programme>
+  <programme start="20261219163800 +0100" stop="20261219165300 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Monstruos y Piratas</title>
+    <desc lang="es">Tesoros escondidos, islas misteriosas, mapas indescifrables y criaturas cómicas.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/20/06/20062385_445EF0715C786496.jpg" />
   </programme>
   <programme start="20261219164900 +0100" stop="20261219165400 +0100" channel="Canal.24.h.es">
     <title lang="es">En Una Palabra: Salvador Sobral</title>
@@ -6891,6 +6707,11 @@
     <desc lang="es">Viajamos a la capital aragonesa para conocer la basílica del Pilar, los restos de la  Caesaraugusta romana, la borraja, las madejas y el ternasco.</desc>
     <url>https://www.rtve.es/v/16658342</url>
     <icon src="https://img.rtve.es/v/16658342?w=100" />
+  </programme>
+  <programme start="20261219165300 +0100" stop="20261219170000 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Cleo : El círculo y los sentidos</title>
+    <desc lang="es">Raúl les enseña a Irma y a Martina cómo hacer círculos con un compás.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/58/12585958_1A14CC9490F6103D.jpg" />
   </programme>
   <programme start="20261219165400 +0100" stop="20261219170000 +0100" channel="Canal.24.h.es">
     <title lang="es">**Dia Rana "Las Ranas"</title>
@@ -6907,11 +6728,31 @@
     <url>https://www.rtve.es/pr/46052</url>
     <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
   </programme>
+  <programme start="20261219170000 +0100" stop="20261219170800 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Cleo : Del infinito a lo invisible</title>
+    <desc lang="es">En esta ocasión, Cleo ha conocido un montón de instrumentos ópticos, como el microscopio.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/58/12585958_1A14CC9490F6103D.jpg" />
+  </programme>
+  <programme start="20261219170800 +0100" stop="20261219171600 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Tutu : Selfie</title>
+    <desc lang="es">Tutu tiene un problema, un reto y una tarea al aprender qué es una selfi.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808824_c38efce58592bcebfa402876d3837dfe.jpg" />
+  </programme>
+  <programme start="20261219171600 +0100" stop="20261219172300 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Momonsters : Hacer fotos</title>
+    <desc lang="es">Annipe, una niña egipcia de nueve años, revela lo que más le gusta: tomar fotografías. Los Momonstros organizan un concurso para aprender a tomar fotografías.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808652_e21e433194ecf940a7fa09152abd58ae.jpg" />
+  </programme>
   <programme start="20261219172000 +0100" stop="20261219175000 +0100" channel="La.2.es">
     <title lang="es">Grandes Documentales La Carrera De La Vida</title>
     <desc lang="es">En este episodio, se explora la Carrera de la Vida a pequeña escala, pero no menos competitiva o cruel.</desc>
     <url>https://www.rtve.es/pr/138250</url>
     <icon src="https://img.rtve.es/p/138250/imgportada?w=400" />
+  </programme>
+  <programme start="20261219172300 +0100" stop="20261219173100 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Momonsters : Duelo de risas</title>
+    <desc lang="es">Yani, un niño holandés de 9 años, revela lo que más le gusta: tener desafíos de risa. Los Momonstros organizan su propio desafío de risa: bailan y hacen muecas y sonidos divertidos.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808483_0c2e7940c3d37aae06c8242a7f64e27d.jpg" />
   </programme>
   <programme start="20261219173000 +0100" stop="20261219174500 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
@@ -6922,6 +6763,16 @@
   <programme start="20261219173000 +0100" stop="20261219191500 +0100" channel="La.1.es">
     <title lang="es">Sesion De Tarde El Principe Y Yo</title>
     <desc lang="es">Paige, una estudiante de medicina, se enamora de Eddie, sin saber que es el príncipe de Dinamarca, juntos deben afrontar las costumbres del príncipe.</desc>
+  </programme>
+  <programme start="20261219173100 +0100" stop="20261219173800 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Croco doc</title>
+    <desc lang="es">Serie que enseña a conocer las enfermedades y a vivir con tranquilidad la experiencia de ir al doctor. En Zoolandia, un pueblo habitado por animales, cuando los vecinos se enferman, acuden a consulta con un simpático doctor cocodrilo.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/74/28741779_5e33a9231aea746f0296b1a462b4bac8.jpg" />
+  </programme>
+  <programme start="20261219173800 +0100" stop="20261219174600 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Croco doc</title>
+    <desc lang="es">Serie que enseña a conocer las enfermedades y a vivir con tranquilidad la experiencia de ir al doctor. En Zoolandia, un pueblo habitado por animales, cuando los vecinos se enferman, acuden a consulta con un simpático doctor cocodrilo.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/74/28741779_5e33a9231aea746f0296b1a462b4bac8.jpg" />
   </programme>
   <programme start="20261219174500 +0100" stop="20261219180000 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
@@ -6935,6 +6786,11 @@
     <url>https://www.rtve.es/pr/58990</url>
     <icon src="https://img.rtve.es/p/58990?w=100" />
   </programme>
+  <programme start="20261219174600 +0100" stop="20261219175900 +0100" channel="Clan.Internacional.es">
+    <title lang="es">El mundo de Pau</title>
+    <desc lang="es">"El Mundo de Pau" cuenta la historia de un niño de 9 años con Síndrome de Down. Para Pau, un niño de 9 años con síndrome de Down, tener un cromosoma de más le hace ver el mundo con otros ojos; una mirada pura, limpia y cristalina.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/20/34/20340144_14B672CEC3753D39.jpg" />
+  </programme>
   <programme start="20261219175000 +0100" stop="20261219180000 +0100" channel="La.2.es">
     <title lang="es">Cine De Barrio</title>
     <desc lang="es">Programa de entrevistas y reportajes previo a la emisión de la película para su contextualización.</desc>
@@ -6947,13 +6803,18 @@
     <url>https://www.rtve.es/v/16265227</url>
     <icon src="https://img.rtve.es/v/16265227?w=100" />
   </programme>
+  <programme start="20261219175900 +0100" stop="20261219182800 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Big Band Clan</title>
+    <desc lang="es">Las aventuras de cuatro niños en la hora extra matinal que comparten antes de entrar a clase con un loco maestro que les quiere mostrar las maravillas de la ciencia.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/22/37/22370975_6bc9223f01035c6109b06f2b28421195.jpg" />
+  </programme>
   <programme start="20261219180000 +0100" stop="20261219183000 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
     <desc lang="es">INFORMACIÓN CONTINUA 24 HORAS 366 DIAS AL AÑO</desc>
     <url>https://www.rtve.es/pr/46052</url>
     <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
   </programme>
-  <programme start="20261219180000 +0100" stop="20261219194500 +0100" channel="La.2.es">
+  <programme start="20261219180000 +0100" stop="20261219193000 +0100" channel="La.2.es">
     <title lang="es">Cine De Barrio Jenaro El De Los 14</title>
     <desc lang="es">Jenaro es el pregonero de El Rollo, un pueblecito de Extremadura. Tras acertar una quiniela de 14, su vida cambia por completo.</desc>
   </programme>
@@ -6963,17 +6824,32 @@
     <url>https://www.rtve.es/pr/1568</url>
     <icon src="https://img.rtve.es/p/1568?w=100" />
   </programme>
+  <programme start="20261219182800 +0100" stop="20261219183500 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Los Wawies : El wawie que mejor surfea</title>
+    <desc lang="es">Sha observa a los humanos surfear en Hawái y aprende un truco que comparte con los Wawies, quienes quedan sorprendidos y lo felicitan. Bow, celoso, intenta superarlo con giros y acrobacias.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/91/23913047_7016a1b99c028e7aa1a164797e56fbb6.jpg" />
+  </programme>
   <programme start="20261219183000 +0100" stop="20261219184500 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
     <desc lang="es">INFORMACIÓN CONTINUA 24 HORAS 366 DIAS AL AÑO</desc>
     <url>https://www.rtve.es/pr/46052</url>
     <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
   </programme>
+  <programme start="20261219183500 +0100" stop="20261219184300 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Los Wawies : El concurso</title>
+    <desc lang="es">Sha observa un pastel hecho por humanos en México, y a Opo y Aca se les ocurre crear la wawatarta: la tarta perfecta. Sin embargo, Opo y Aca no se llevan bien cocinando juntos.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/91/23913047_7016a1b99c028e7aa1a164797e56fbb6.jpg" />
+  </programme>
   <programme start="20261219184000 +0100" stop="20261219193000 +0100" channel="Star.es">
     <title lang="es">Acacias, 38</title>
     <desc lang="es">Serie diaria en la que se narraran la vida  de los personajes que habitan una comunidad de vecinos, aa principios del siglo XX en Madrid</desc>
     <url>https://www.rtve.es/v/4292118</url>
     <icon src="https://img.rtve.es/v/4292118?w=100" />
+  </programme>
+  <programme start="20261219184300 +0100" stop="20261219191400 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Aprendemos en Clan</title>
+    <desc lang="es">Programa dirigido a los niños, para que sigan aprendiendo desde casa y puedan afrontar los nuevos retos educativos.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/73/28736078_af15ab4b04238a4bbc1fff287b666569.jpg" />
   </programme>
   <programme start="20261219184500 +0100" stop="20261219190000 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
@@ -6987,11 +6863,21 @@
     <url>https://www.rtve.es/pr/46052</url>
     <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
   </programme>
+  <programme start="20261219191400 +0100" stop="20261219192600 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Bat Pat : Otro chillido en la pared</title>
+    <desc lang="es">Martin escucha ruidos espeluznantes durante la noche. La pandilla descubre que el ruido es provocado por un fantasma, Dudley, con un gran problema: está encantando casas en Fogville.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808828_0a122fad59146a45e48feb654993ce4a.jpg" />
+  </programme>
   <programme start="20261219191500 +0100" stop="20261219205500 +0100" channel="La.1.es">
     <title lang="es">Cosas Nuestras</title>
     <desc lang="es">Programa de entretenimiento para los fines de semana</desc>
     <url>https://www.rtve.es/pr/1031215</url>
     <icon src="https://img.rtve.es/p/1031215/imgportada?w=400" />
+  </programme>
+  <programme start="20261219192600 +0100" stop="20261219193800 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Bat Pat : Pisando fuerte</title>
+    <desc lang="es">La pandilla se encuentra con una misteriosa criatura que vaga por Fogville. La criatura resulta ser un pequeño dinosaurio y, como cualquier buen dinosaurio, por naturaleza intenta pisotear los edificios de la ciudad.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808958_d06ba6880ece8fb7b6edba4d4c14f73c.jpg" />
   </programme>
   <programme start="20261219193000 +0100" stop="20261219194500 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
@@ -6999,11 +6885,22 @@
     <url>https://www.rtve.es/pr/46052</url>
     <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
   </programme>
+  <programme start="20261219193000 +0100" stop="20261219203000 +0100" channel="La.2.es">
+    <title lang="es">Dias De Cine</title>
+    <desc lang="es">Programa de información y crítica, en el que se repasan los estrenos cinematográficos más importantes de la semana.</desc>
+    <url>https://www.rtve.es/pr/20210</url>
+    <icon src="https://img.rtve.es/p/20210/imgportada?w=400" />
+  </programme>
   <programme start="20261219193000 +0100" stop="20261219202500 +0100" channel="Star.es">
     <title lang="es">Acacias, 38</title>
     <desc lang="es">Serie diaria en la que se narraran la vida  de los personajes que habitan una comunidad de vecinos, aa principios del siglo XX en Madrid</desc>
     <url>https://www.rtve.es/v/4293662</url>
     <icon src="https://img.rtve.es/v/4293662?w=100" />
+  </programme>
+  <programme start="20261219193800 +0100" stop="20261219195100 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Bat Pat : Deja de hacer el payaso</title>
+    <desc lang="es">Un payaso espeluznante aparece sin ser invitado en las fiestas de cumpleaños de los niños de Fogville asustando a todos. Cuando el payaso aparece en el cumpleaños de Martin, Bat Pat y los niños se dan cuenta de que es un pequeño monstruo payaso.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/80/28808540_69fa2a045240badcb897c639172ee814.jpg" />
   </programme>
   <programme start="20261219194500 +0100" stop="20261219200000 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
@@ -7011,17 +6908,21 @@
     <url>https://www.rtve.es/pr/46052</url>
     <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
   </programme>
-  <programme start="20261219194500 +0100" stop="20261219203000 +0100" channel="La.2.es">
-    <title lang="es">Dias De Cine</title>
-    <desc lang="es">Programa de información y crítica, en el que se repasan los estrenos cinematográficos más importantes de la semana.</desc>
-    <url>https://www.rtve.es/pr/20210</url>
-    <icon src="https://img.rtve.es/p/20210/imgportada?w=400" />
+  <programme start="20261219195100 +0100" stop="20261219200200 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Polinópolis</title>
+    <desc lang="es">En Polinópolis, un grupo increíblemente diverso de amigos se enfrenta a sus primeras experiencias en la vida... ¡Y de las maneras más extrañas e inesperadas!</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/96/12962965_35B333F1FB8FE76F.jpg" />
   </programme>
   <programme start="20261219200000 +0100" stop="20261219202800 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
     <desc lang="es">INFORMACIÓN CONTINUA 24 HORAS 366 DIAS AL AÑO</desc>
     <url>https://www.rtve.es/pr/46052</url>
     <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
+  </programme>
+  <programme start="20261219200200 +0100" stop="20261219201400 +0100" channel="Clan.Internacional.es">
+    <title lang="es">Polinópolis</title>
+    <desc lang="es">En Polinópolis, un grupo increíblemente diverso de amigos se enfrenta a sus primeras experiencias en la vida... ¡Y de las maneras más extrañas e inesperadas!</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/12/96/12962965_35B333F1FB8FE76F.jpg" />
   </programme>
   <programme start="20261219201000 +0100" stop="20261219205500 +0100" channel="TVE.Internacional.es">
     <title lang="es">Saber Y Ganar Fin De Semana</title>
@@ -7101,7 +7002,7 @@
     <url>https://www.rtve.es/pr/148390</url>
     <icon src="https://img.rtve.es/p/148390/imgportada?w=400" />
   </programme>
-  <programme start="20261219213000 +0100" stop="20261219220000 +0100" channel="La.2.es">
+  <programme start="20261219213000 +0100" stop="20261219220500 +0100" channel="La.2.es">
     <title lang="es">Malas Lenguas Noche</title>
     <desc lang="es">Magacine semanal de actualidad social y política.</desc>
     <url>https://www.rtve.es/pr/1030975</url>
@@ -7131,12 +7032,6 @@
     <url>https://www.rtve.es/pr/1030975</url>
     <icon src="https://img.rtve.es/p/1030975/imgportada?w=400" />
   </programme>
-  <programme start="20261219220000 +0100" stop="20261219234500 +0100" channel="La.2.es">
-    <title lang="es">Premios Jose Maria Forque</title>
-    <desc lang="es">El Premio Cinematográfico José María Forqué reconoce las mejores producciones españolas por sus valores técnicos y artísticos de 2026</desc>
-    <url>https://www.rtve.es/pr/52650</url>
-    <icon src="https://img.rtve.es/p/52650/imgportada?w=400" />
-  </programme>
   <programme start="20261219220000 +0100" stop="20261219232500 +0100" channel="TVE.Internacional.es">
     <title lang="es">Hitster: El Juego De Los Grandes Éxitos</title>
     <desc lang="es">`Hitster: el juego de los grandes éxitos¿, en este programa del concurso musical participan Grison, Ruth Lorenzo, Juan Sanguino y Carolina Iglesias.</desc>
@@ -7148,6 +7043,12 @@
     <desc lang="es">INFORMACIÓN CONTINUA 24 HORAS 366 DIAS AL AÑO</desc>
     <url>https://www.rtve.es/pr/46052</url>
     <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
+  </programme>
+  <programme start="20261219220500 +0100" stop="20261219235000 +0100" channel="La.2.es">
+    <title lang="es">Premios Jose Maria Forque</title>
+    <desc lang="es">El Premio Cinematográfico José María Forqué reconoce las mejores producciones españolas por sus valores técnicos y artísticos de 2026</desc>
+    <url>https://www.rtve.es/pr/52650</url>
+    <icon src="https://img.rtve.es/p/52650/imgportada?w=400" />
   </programme>
   <programme start="20261219222000 +0100" stop="20261219234500 +0100" channel="Star.es">
     <title lang="es">Cine</title>
@@ -7179,17 +7080,17 @@
     <url>https://www.rtve.es/pr/106491</url>
     <icon src="https://img.rtve.es/p/106491/imgportada?w=400" />
   </programme>
-  <programme start="20261219234500 +0100" stop="20261220011000 +0100" channel="La.2.es">
-    <title lang="es">Cine La Noche Que Mi Madre Mato A Mi Padre</title>
-    <desc lang="es">Isabel, es la anfitriona de una cena muy especial. En mitad de la cena aparece el ex de Isabel con su nueva novia y la cena se va enredando.</desc>
-    <url>https://www.rtve.es/v/4382698</url>
-    <icon src="https://img.rtve.es/v/4382698?w=400" />
-  </programme>
   <programme start="20261219234500 +0100" stop="20261220003500 +0100" channel="Star.es">
     <title lang="es">La Promesa</title>
     <desc lang="es">Julieta despierta y Manuel sufre al verla con Ciro.</desc>
     <url>https://www.rtve.es/v/17108229</url>
     <icon src="https://img.rtve.es/v/17108229?w=100" />
+  </programme>
+  <programme start="20261219235000 +0100" stop="20261220011500 +0100" channel="La.2.es">
+    <title lang="es">Cine La Noche Que Mi Madre Mato A Mi Padre</title>
+    <desc lang="es">Isabel, es la anfitriona de una cena muy especial. En mitad de la cena aparece el ex de Isabel con su nueva novia y la cena se va enredando.</desc>
+    <url>https://www.rtve.es/v/4382698</url>
+    <icon src="https://img.rtve.es/v/4382698?w=400" />
   </programme>
   <programme start="20261220000000 +0100" stop="20261220003000 +0100" channel="Canal.24.h.es">
     <title lang="es">Noticias 24 H</title>
@@ -7221,7 +7122,7 @@
     <url>https://www.rtve.es/pr/46052</url>
     <icon src="https://img.rtve.es/p/46052/imgportada?w=400" />
   </programme>
-  <programme start="20261220011000 +0100" stop="20261220031500 +0100" channel="La.2.es">
+  <programme start="20261220011500 +0100" stop="20261220032000 +0100" channel="La.2.es">
     <title lang="es">La Noche Tematica</title>
     <desc lang="es">El negocio de las apuestas online mueve decenas de millones de euros. El fútbol representa dos tercios de los beneficios.</desc>
     <url>https://www.rtve.es/pr/1641</url>
@@ -7291,7 +7192,7 @@
     <url>https://www.rtve.es/pr/1726</url>
     <icon src="https://img.rtve.es/p/1726/imgportada?w=400" />
   </programme>
-  <programme start="20261220031500 +0100" stop="20261220034000 +0100" channel="La.2.es">
+  <programme start="20261220032000 +0100" stop="20261220034500 +0100" channel="La.2.es">
     <title lang="es">Guggenheim Guggenheim 2025</title>
     <desc lang="es">documentales sobre exposiciones en el Museo Guggenheim de Bilbao</desc>
     <url>https://www.rtve.es/pr/46350</url>
@@ -7309,7 +7210,7 @@
     <url>https://www.rtve.es/v/5668128</url>
     <icon src="https://img.rtve.es/v/5668128?w=100" />
   </programme>
-  <programme start="20261220034000 +0100" stop="20261220043000 +0100" channel="La.2.es">
+  <programme start="20261220034500 +0100" stop="20261220043500 +0100" channel="La.2.es">
     <title lang="es">Documental Planeta Helado Ii</title>
     <desc lang="es">Las montañas que encontramos en todos los continentes crean mundos helados únicos que son el hogar de animales verdaderamente extraordinarios.</desc>
     <url>https://www.rtve.es/v/16869117</url>
@@ -7333,7 +7234,7 @@
     <url>https://www.rtve.es/pr/1726</url>
     <icon src="https://img.rtve.es/p/1726/imgportada?w=400" />
   </programme>
-  <programme start="20261220043000 +0100" stop="20261220052000 +0100" channel="La.2.es">
+  <programme start="20261220043500 +0100" stop="20261220052500 +0100" channel="La.2.es">
     <title lang="es">Documental Los Habitantes Ocultos De Sierra Morena</title>
     <desc lang="es">Sierra Morena es uno de los puntos calientes de biodiversidad del planeta. Cientos de especies, se han adaptado a este clima mediterráneo semiárido.</desc>
     <url>https://www.rtve.es/v/16070671</url>
@@ -7351,17 +7252,17 @@
     <url>https://www.rtve.es/pr/62770</url>
     <icon src="https://img.rtve.es/p/62770?w=100" />
   </programme>
-  <programme start="20261220052000 +0100" stop="20261220054500 +0100" channel="La.2.es">
-    <title lang="es">Documental Asesinos Salvajes</title>
-    <desc lang="es">Estos gentiles gigantes vagan por algunas de las llanuras más hermosas del mundo, armados con colmillos y cuernos poderosos.</desc>
-    <url>https://www.rtve.es/pr/1032566</url>
-    <icon src="https://img.rtve.es/p/1032566/imgportada?w=400" />
-  </programme>
   <programme start="20261220052000 +0100" stop="20261220060000 +0100" channel="Star.es">
     <title lang="es">Sequía</title>
     <desc lang="es">Aparecen dos cuerpos en el embalse de Campomediano, vacío por la sequía. La investigación está a cargo del comisario Ortiz y la inspectora Yanes.</desc>
     <url>https://www.rtve.es/v/6287979</url>
     <icon src="https://img.rtve.es/v/6287979?w=100" />
+  </programme>
+  <programme start="20261220052500 +0100" stop="20261220055000 +0100" channel="La.2.es">
+    <title lang="es">Documental Asesinos Salvajes</title>
+    <desc lang="es">Estos gentiles gigantes vagan por algunas de las llanuras más hermosas del mundo, armados con colmillos y cuernos poderosos.</desc>
+    <url>https://www.rtve.es/pr/1032566</url>
+    <icon src="https://img.rtve.es/p/1032566/imgportada?w=400" />
   </programme>
   <programme start="20261220054500 +0100" stop="20261220060000 +0100" channel="TVE.Internacional.es">
     <title lang="es">Sukha</title>
